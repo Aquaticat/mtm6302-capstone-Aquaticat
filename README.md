@@ -3,3 +3,7 @@
 Name: Aquaticat
 
 Project: Capstone
+
+## mockup
+
+See ![png](mockup.png) and ![pdf](mockup.pdf).
