@@ -1,0 +1,24 @@
+:root {
+  --dark: #00020f;
+  --dark-darker: #000;
+  --light: #8291f2;
+  --light-lighter: #fff;
+
+  color: var(--light-lighter);
+  background-color: var(--dark);
+
+  font-feature-settings: 'liga' 1, 'calt' 1;
+}
+
+@font-face {
+  font-family: MyInter;
+  src: url(./assets/InterVariable.woff2);
+}
+
+:root, span {
+  font-family: MyInter;
+}
+
+input[type=date] {
+  appearance: none;
+}
