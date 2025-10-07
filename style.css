@@ -19,6 +19,37 @@
   font-family: MyInter;
 }
 
+picture, img {
+  max-inline-size: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+
 input[type=date] {
   appearance: none;
+  border-inline: none;
+  border-block-start: none;
+  background-color: unset;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: text;
+}
+
+.favoriteToggle {
+  appearance: none;
+  border: none;
+  background-color: unset;
+  font-family: inherit;
+  color: var(--light);
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.imageTitle {
+  font-size: 2rem;
 }
