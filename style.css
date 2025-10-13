@@ -112,9 +112,6 @@ body {
   font-weight: bold;
 }
 
-.description {
-}
-
 .card {
   > * + * {
     margin-block-start: 1rem;
@@ -129,4 +126,10 @@ body {
 
 h1, .favorites__title {
   font-size: min(12vi, 3rem);
+}
+
+.favorites {
+  > * + * {
+    margin-block-start: 1rem;
+  }
 }
