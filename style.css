@@ -25,6 +25,8 @@ picture, img {
 
 button {
   cursor: pointer;
+  min-inline-size: 3rem;
+  min-block-size: 3rem;
 }
 
 
@@ -52,4 +54,16 @@ input[type=date] {
 
 .imageTitle {
   font-size: 2rem;
+}
+
+.apod {
+  text-align: center;
+}
+
+.description {
+  width: 300px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
