@@ -8,6 +8,8 @@
   background-color: var(--dark);
 
   font-feature-settings: 'liga' 1, 'calt' 1;
+
+  color-scheme: dark;
 }
 
 @font-face {
@@ -15,8 +17,12 @@
   src: url(./assets/InterVariable.woff2);
 }
 
-:root, span {
+:root {
   font-family: MyInter;
+}
+
+span {
+  font-family: inherit;
 }
 
 picture, img {
@@ -27,6 +33,38 @@ button {
   cursor: pointer;
   min-inline-size: 3rem;
   min-block-size: 3rem;
+}
+
+figure {
+  margin: 0;
+}
+
+span, p {
+  line-height: 1.5;
+}
+
+details {
+  &:not([open]) {
+    > summary {
+      &::after {
+        content: '…';
+        color: var(--light);
+      }
+    }
+  }
+}
+
+body {
+  > * + * {
+    margin-block-start: 2rem;
+  }
+}
+
+hr {
+  border-color: var(--light);
+  &.fullBleed {
+    transform: scaleX(2);
+  }
 }
 
 
@@ -40,6 +78,17 @@ input[type=date] {
   font-size: inherit;
   font-weight: inherit;
   cursor: text;
+
+  font-feature-settings: "tnum" 1;
+  inline-size: 12ch;
+}
+
+body {
+  max-inline-size: calc(768rem / 16);
+  margin-inline: auto;
+  padding-inline: 1rem;
+
+  margin-block: 2rem;
 }
 
 .favoriteToggle {
@@ -53,17 +102,31 @@ input[type=date] {
 }
 
 .imageTitle {
-  font-size: 2rem;
+  font-size: min(8vi, 2rem);
+  font-weight: bold;
 }
 
 .apod {
   text-align: center;
+  font-size: min(8vi, 2rem);
+  font-weight: bold;
 }
 
 .description {
-  width: 300px;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  overflow: hidden;
+}
+
+.card {
+  > * + * {
+    margin-block-start: 1rem;
+  }
+}
+
+.flow {
+  > * + p {
+    margin-block-start: 1rem;
+  }
+}
+
+h1, .favorites__title {
+  font-size: min(12vi, 3rem);
 }
