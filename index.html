@@ -10,12 +10,15 @@
   <title>Capstone</title>
   <link rel="stylesheet" href="./style.css">
   <link rel="preload" href="./assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="./script.js"></script>
 </head>
 
 <body>
   <section class="current card">
     <p class="apod">Astronomy Picture of
-      <input type="date" value="2025-09-09" class="dateInput"><button type="button" class="favoriteToggle">
+      <label>
+        <span class="visuallyHidden">date input</span>
+        <input type="date" value="2025-09-09" class="dateInput"></label><button type="button" class="favoriteToggle">
         <span>
           ♡
         </span>
