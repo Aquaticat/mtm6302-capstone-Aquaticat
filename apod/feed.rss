@@ -1,0 +1,3000 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>APOD</title>
+        <link>https://apod.nasa.gov/</link>
+        <description>Astronomy Picture of the Day</description>
+        <lastBuildDate>Sun, 19 Oct 2025 04:05:05 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/etabits/apodrss</generator>
+        <language>en</language>
+        <image>
+            <title>APOD</title>
+            <url>https://apod.nasa.gov/favicon.ico</url>
+            <link>https://apod.nasa.gov/</link>
+        </image>
+        <copyright>APOD.nasa.gov</copyright>
+        <item>
+            <title><![CDATA[NGC 6960: The Witch's Broom Nebula]]></title>
+            <link>https://apod.nasa.gov/apod/ap251001.html</link>
+            <guid>https://apod.nasa.gov/apod/ap251001.html</guid>
+            <dc:creator>Brian Meyers</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 01 Oct 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Ten thousand years ago, before the dawn of recorded human history,
+a new light would suddenly have appeared in the
+night sky and faded after a few weeks]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2510/WitchBroom_Meyers_1080.jpg" alt="A starfield is shown that has a multi-filament
+nebula flowing across it horizontally. The most
+prominent colors are red and blue.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Ten thousand years ago, before the dawn of recorded human history,
+a new light would suddenly have appeared in the
+night sky and faded after a few weeks.
+
+Today we know this light was from a
+<a href="http://chandra.harvard.edu/xray_sources/supernovas.html">supernova,
+or exploding star</a>,
+and record the expanding debris cloud as the
+<a href="ap250602.html">Veil Nebula</a>, a
+<a href="http://en.wikipedia.org/wiki/List_of_supernova_remnants">supernova remnant</a>.
+
+This sharp telescopic view is centered on a
+<a href="http://en.wikipedia.org/wiki/File:Cygnus_Loop_Labeled.png">western
+segment</a> of the
+Veil Nebula cataloged as
+<a href="http://en.wikipedia.org/wiki/New_General_Catalog">NGC</a> 6960 but less formally known as the Witch's Broom Nebula.
+
+Blasted out in the cataclysmic explosion, an
+<a href="https://science.nasa.gov/solar-system/10-things-going-interstellar/">interstellar</a> shock wave plows
+through space sweeping up and exciting interstellar material.
+
+Imaged with narrow band filters, the
+<a href="ap170919.html">glowing filaments</a> are
+like long ripples in a sheet seen almost edge on,
+remarkably well separated into atomic hydrogen (red)
+and oxygen (blue-green) gas.
+
+The complete supernova remnant lies about 1400
+<a href="https://spaceplace.nasa.gov/light-year/">light-years</a>
+away towards the
+<a href="ap101119.html">constellation Cygnus</a>.
+
+This Witch's <a href="https://i.ytimg.com/vi/D3tZOUeTeRU/maxresdefault.jpg">Broom</a> actually spans about 35 light-years.
+
+The bright star in the frame is
+<a href="http://stars.astro.illinois.edu/sow/52cyg.html">52 Cygni</a>,
+visible with the unaided eye from
+a dark location but unrelated to the ancient supernova remnant.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2510/WitchBroom_Meyers_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Comet Lemmon Brightens]]></title>
+            <link>https://apod.nasa.gov/apod/ap250930.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250930.html</guid>
+            <dc:creator>Julien De Winter</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 30 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Comet Lemmon is brightening and moving into morning northern skies]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/CometLemmon_DeWinter_960.jpg" alt="A starfield is shown that has a bright comet.
+The comet shows a green head on the lower left and
+an ion tail with significant structure extending out
+to the upper right.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Comet Lemmon is brightening and moving into morning northern skies.
+
+Besides
+<a href="ap250916.html">Comet SWAN25B</a> and
+<a href="ap250929.html">Comet ATLAS</a>,
+<a href="https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)">Comet C/2025 A6 (Lemmon)</a> is now the third comet
+currently visible with binoculars and on long camera exposures.
+
+<a href="https://earthsky.org/space/5-bright-comets-approaching-earth-charts-2025-2026/">Comet Lemmon</a> was discovered early this year
+and is still headed into the inner
+<a href="https://science.nasa.gov/solar-system/">Solar System</a>.
+
+The comet will round the Sun on November 8, but first it will pass its nearest to the Earth -- at about half the
+<a href="https://en.wikipedia.org/wiki/Astronomical_unit">Earth-Sun distance</a>
+-- on October 21.
+
+Although the brightnesses of comets are
+<a href="https://www.shutterstock.com/image-photo/cat-sitting-front-laptop-stares-600nw-553939873.jpg">notoriously hard to predict</a>, optimistic estimates have
+<a href="https://theskylive.com/c2025a6-info">Comet Lemmon</a>
+then becoming visible to the unaided eye.
+
+The <a href="https://science.nasa.gov/solar-system/comets/facts/">comet</a> should be best seen in predawn skies until mid-October,
+when it also becomes visible in evening skies.
+
+The
+<a href="https://app.astrobin.com/i/lsnen5">featured image</a> showing the comet's split and rapidly changing ion
+<a href="https://en.wikipedia.org/wiki/Comet_tail">tail</a>
+was taken in
+<a href="https://en.wikipedia.org/wiki/Texas">Texas</a>,
+<a href="https://www.cia.gov/the-world-factbook/countries/united-states/">USA</a> late last week.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/CometLemmon_DeWinter_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Two Camera Comets in One Sky]]></title>
+            <link>https://apod.nasa.gov/apod/ap250929.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250929.html</guid>
+            <dc:creator>Luc Perrot</dc:creator>
+            <dc:creator>TWAN</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 29 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+It may look like these comets are racing, but they are not]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/TwoComets_Perrot_960.jpg" alt="A starfield is shown that has two short streaks
+running diagonally.  At closer inspection, they are
+two comets both with white-green heads and white
+tails.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+It may look like these comets are racing, but they are not.
+
+Comets
+<a href="https://en.wikipedia.org/wiki/C/2025_K1_(ATLAS)">C/2025 K1 ATLAS</a> (left) and
+<a href="https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)">C/2025 R2 SWAN</a> (right)
+appeared near each other by chance last week in the
+<a href="https://www.facebook.com/photo?fbid=1310580907110669&amp;set=a.216372196531551">featured image</a> taken from France's
+<a href="https://en.wikipedia.org/wiki/R%C3%A9union">Reunion</a>
+<a href="https://youtu.be/MUEVBSiWWR8">Island</a> in the southern
+<a href="https://en.wikipedia.org/wiki/Indian_Ocean">Indian Ocean</a>.
+
+Fainter
+<a href="https://www.skyatnightmagazine.com/news/c-2025-k1-atlas">Comet ATLAS</a> is approaching our Sun and will reach its closest approach in early October when it is also expected to be its brightest -- although still only
+<a href="https://theskylive.com/c2025k1-info">likely visible</a>
+with long exposures on a camera.
+
+The brighter comet, nicknamed
+<a href="ap250916.html">SWAN25B</a>, is now headed away from our
+<a href="https://science.nasa.gov/sun/">Sun</a>,
+although its closest approach to Earth is expected in mid-October,
+when <a href="https://images.ctfassets.net/sfnkq8lmu5d7/tnPfU8draFS8Kuasr1CAr/9e6282b240cdf13024cc13fa868d6636/2024-10-22_How_long_can_a_puppy_be_left_alone">optimistic estimates</a> have it becoming bright enough to see with the unaided eye.
+
+Each <a href="https://science.nasa.gov/solar-system/comets/facts/">comet</a> has a greenish
+<a href="https://en.wikipedia.org/wiki/Coma_(comet)">coma</a> of expelled gas and an
+<a href="ap250918.html">ion tail</a> pointing away from the Sun.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/TwoComets_Perrot_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Leopard Spots on Martian Rocks]]></title>
+            <link>https://apod.nasa.gov/apod/ap250928.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250928.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>JPL-Caltech</dc:creator>
+            <dc:creator>MSSS</dc:creator>
+            <dc:creator>Perseverance Rover</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 28 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What is creating these unusual spots?
+
+Light-colored spots on
+Martian rocks,
+each surrounded by a dark border, were discovered last year by
+NASA's
+Perseverance Rover currently exploring
+Mars]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/LeopardSpots_Perseverance_960.jpg" alt="Part of a large rock on Mars is shown being mostly
+orange. On the rock are several irregular light-colored areas
+surrounded by a dark border. The spots are only millimeters
+across but might be a remnant biosignature of ancient
+Martian life.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What is creating these unusual spots?
+
+Light-colored spots on
+<a href="ap991030.html">Martian rocks</a>,
+each surrounded by a dark border, were discovered last year by
+<a href="https://www.nasa.gov/">NASA</a>'s
+<a href="https://science.nasa.gov/mission/mars-2020-perseverance/">Perseverance Rover</a> currently exploring
+<a href="https://science.nasa.gov/mars/">Mars</a>.
+
+Dubbed <a href="https://en.wikipedia.org/wiki/Leopard#/media/File:African_leopard_male_(cropped).jpg">leopard</a> spots because of their seemingly similarity to markings on famous
+<a href="https://img.freepik.com/premium-photo/front-view-kitten-hunting-pose_7502-2520.jpg">Earth-bound predators</a>, these curious patterns are being studied with the possibility they were created by
+<a href="https://science.nasa.gov/blogs/was-there-life-on-mars/">ancient Martian life</a>.
+
+The <a href="https://science.nasa.gov/resource/perseverance-finds-a-rock-with-leopard-spots/">pictured</a> spots measure only
+<a href="https://www.quora.com/What-is-something-the-size-of-a-millimeter">millimeter</a>s across and were discovered on a
+<a href="https://www.flickr.com/photos/lunexit/53885766401/in/pool-apods/">larger rock</a> named
+<a href="https://youtu.be/bknMDwCjFHo&quot;">Cheyava Falls</a>.
+
+The exciting but
+<a href="https://www.scientificamerican.com/article/nasas-perseverance-rover-discovers-a-rock-that-may-contain-alien/">unproven speculation</a>
+is that long ago,
+<a href="https://en.wikipedia.org/wiki/Microorganism">microbe</a>s
+generated energy with chemical reactions that
+turned rock from red to white while leaving a dark biosignature ring,
+like some
+<a href="https://www.atlasobscura.com/articles/earliest-life-on-earth-rocks">similarly appearing spots</a> on
+<a href="https://www.geocaching.com/geocache/GC3T4BT">Earth rocks</a>.
+
+Although other <a href="https://en.wikipedia.org/wiki/Hematite#Mars">non-biological explanations</a> have not been ruled out,
+speculation focusing on this potential biological origin is causing
+<a href="https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/">much intrigue</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/LeopardSpots_Perseverance_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Rocket in the Sun]]></title>
+            <link>https://apod.nasa.gov/apod/ap250927.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250927.html</guid>
+            <dc:creator>Pascal Fouquet</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 27 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+On the morning of September 24
+a rocket crosses the bright solar disk in this long range
+telescopic snapshot captured from Orlando, Florida]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/IMAP-IG2-001_1024.JPG" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://science.nasa.gov/blogs/imap/2025/09/24/liftoff-three-new-space-weather-spacecraft-soar-into-florida-sky/">On the morning of September 24</a>
+a rocket crosses the bright solar disk in this long range
+telescopic snapshot captured from Orlando, Florida.
+
+That's about 50 miles west of its Kennedy Space Center launch site.
+
+This rocket carried three new space weather missions to space.
+
+Signals have now been successfully acquired
+<a href="https://science.nasa.gov/blogs/imap/">from all three</a> -
+NASA's Interstellar Mapping and Acceleration Probe,
+NASA’s Carruthers <a href="ap181028.html">Geocorona</a> Observatory,
+and the National Oceanic and Atmospheric
+Administration (NOAA) Space Weather Follow-On Lagrange 1 (SWFO-L1) -
+as they begin their journey to L1, an Earth-Sun lagrange point.
+
+<a href="https://www.esa.int/Science_Exploration/Space_Science/L1_the_first_Lagrangian_Point">L1 is about 1.5 million kilometers</a>
+in the sunward direction from planet Earth.
+
+Appropriately, major space weather influencers, aka
+dark sunspots in active regions across the Sun,
+are posing with the transiting rocket.
+
+<a href="https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/">In fact, large active region</a>
+AR4225 is just right of the rocket's nose.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/IMAP-IG2-001_1024.JPG" length="0" type="image/JPG"/>
+        </item>
+        <item>
+            <title><![CDATA[A SWAN, an ATLAS, and Mars]]></title>
+            <link>https://apod.nasa.gov/apod/ap250926.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250926.html</guid>
+            <dc:creator>Adam Block</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 26 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+A new visitor to
+the inner Solar System, comet
+C/2025 R2
+(SWAN)
+sports a long ion tail extending diagonally across
+this almost 7 degree wide telescopic field of view
+recorded on September 21]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/C2025_R2_Swan_20250921s1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="ap250916.html">A new visitor to</a>
+the inner Solar System, comet
+<a href="https://earthsky.org/space/new-comet-swan25b-2025/">C/2025 R2
+(SWAN)</a>
+sports a long ion tail extending diagonally across
+this almost 7 degree wide telescopic field of view
+<a href="https://app.astrobin.com/i/vf43w6">recorded on September 21</a>.
+
+A fainter fellow comet also making its inner Solar System debut,
+<a href="https://theskylive.com/c2025k1-info">C/2025 K1 (ATLAS)</a>,
+can be spotted above and left of SWAN's greenish coma,
+just visible against the background sea of stars
+in the constellation Virgo.
+
+Both new comets were only discovered in 2025
+and are joined in this celestial frame by ruddy planet Mars (bottom),
+a more familiar wanderer in planet Earth's night skies.
+
+The <a href="https://science.nasa.gov/solar-system/comets/facts/">comets</a>
+may appear to be in a race, nearly neck and neck
+in their voyage through the inner Solar System and around the Sun.
+
+But this comet SWAN has already reached its perihelion
+or closest approach to the Sun on September 12
+and is now outbound along its orbit.
+
+<a href="https://www.skyatnightmagazine.com/news/c-2025-k1-atlas">This comet ATLAS</a>
+is still inbound though, and will make its
+perihelion passage on October 8.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/C2025_R2_Swan_20250921s1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Saturn Opposite the Sun]]></title>
+            <link>https://apod.nasa.gov/apod/ap250925.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250925.html</guid>
+            <dc:creator>Jin Wang</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 25 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+This year
+Saturn was at opposition
+on September 21, opposite the Sun in planet Earth's sky]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/DSC05293-mark700.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+This year
+<a href="https://earthsky.org/astronomy-essentials/saturn-at-opposition-closest-brightest-best/">Saturn was at opposition</a>
+on September 21, opposite the Sun in planet Earth's sky.
+
+At its closest to Earth, Saturn was also at its
+brightest of the year,
+rising as the Sun set and shining above the horizon
+all night long among the fainter stars of the constellation Pisces.
+
+In this snapshot from the
+<a href="https://en.wikipedia.org/wiki/Wide_Field_Survey_Telescope">Qinghai Lenghu Observatory</a>,
+Tibetan Plateau, southwestern China,
+the outer planet is immersed in a faint, diffuse oval of light
+known as <a href="ap080507.html">the gegenschein</a> or counter glow.
+
+The diffuse gegenschein is produced by sunlight
+backscattered by
+<a href="ap210311.html">interplanetary dust</a>
+along the Solar System's
+<a href="https://science.nasa.gov/solar-system/skywatching/planetary-alignments-and-planet-parades/#hds-sidebar-nav-1">ecliptic plane</a>,
+opposite the Sun in planet Earth's sky.
+
+Like a giant eye, on this dark night Saturn and gegenschein
+seem to stare down on the observatory's telescope domes
+from their <a href="https://en.wikipedia.org/wiki/Antisolar_point">antisolar</a>
+perspective.
+
+Strong atmospheric
+<a href="https://svs.gsfc.nasa.gov/12963">airglow forms</a>
+a colorful background along the horizon.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/DSC05293-mark700.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[GW250114: Rotating Black Holes Collide]]></title>
+            <link>https://apod.nasa.gov/apod/ap250924.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250924.html</guid>
+            <dc:creator>Aurore Simonnet</dc:creator>
+            <dc:creator>SSU</dc:creator>
+            <dc:creator>EdEon</dc:creator>
+            <dc:creator>LIGO Collaboration</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 24 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+It was the strongest gravitational wave signal yet measured -- what did it show?
+
+GW250114
+was detected by both arms of the
+Laser Interferometer Gravitational-wave Observatory (LIGO)
+in Washington and
+Louisiana
+USA earlier this year]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/ArtGw250114_Simonnet_960.jpg" alt="Artwork depicts a colorful version of two black
+holes nearing collision from between the black holes.
+Swirling gas is depicted with wavey lined depicting
+gravitational waves ringing and an artificial grid
+depicting spacetime shown distorting.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+It was the strongest gravitational wave signal yet measured -- what did it show?
+
+<a href="https://en.wikipedia.org/wiki/GW250114">GW250114</a>
+was detected by both arms of the
+<a href="https://www.ligo.caltech.edu/">Laser Interferometer Gravitational-wave Observatory</a> (LIGO)
+in <a href="https://en.wikipedia.org/wiki/Washington_(state)">Washington</a> and
+<a href="https://en.wikipedia.org/wiki/Louisiana">Louisiana</a>
+<a href="https://www.cia.gov/the-world-factbook/countries/united-states/">USA</a> earlier this year.
+
+Analysis showed that the event was created when two
+<a href="https://spaceplace.nasa.gov/black-holes/">black holes</a>, each of mass around 33 times the mass of the
+<a href="https://science.nasa.gov/sun/">Sun</a>,
+coalesced into one larger
+<a href="https://science.nasa.gov/universe/black-holes/">black hole</a> with a mass of around 63 solar masses.
+
+Even though the event happened about a billion light years away,
+the signal was so strong that the spin of all
+<a href="ap191001.html">black holes</a>, as well
+as initial
+<a href="https://www.caltech.edu/about/news/first-overtones-heard-ringing-black-hole">ringing</a> of the final black hole,
+was deduced with
+<a href="https://i.pinimg.com/736x/ea/de/1f/eade1feca67faed06570cf5495621746.jpg">exceptional accuracy</a>.
+
+Furthermore, it was confirmed better than before, as
+<a href="https://en.wikipedia.org/wiki/Black_hole_thermodynamics#Second_law_2">previously predicted</a>, that the total
+<a href="https://science.nasa.gov/universe/black-holes/anatomy/">event horizon</a> area of the combined black hole was greater than those of the
+<a href="ap190414.html">merging black holes</a>.
+
+Featured, an
+<a href="https://www.ligo.caltech.edu/WA/image/ligo20250910a">artist's illustration</a> depicts an
+imaginative and conceptual view from near one of the
+<a href="https://apod.nasa.gov/htmltest/rjn_bht.html">black holes</a> before collision.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/ArtGw250114_Simonnet_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NGC 6357: Cathedral to Massive Stars]]></title>
+            <link>https://apod.nasa.gov/apod/ap250923.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250923.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>CSA</dc:creator>
+            <dc:creator>STScI</dc:creator>
+            <dc:creator>JWST</dc:creator>
+            <dc:creator>Alyssa Pagan</dc:creator>
+            <dc:creator>STScI</dc:creator>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>HST</dc:creator>
+            <dc:creator>IAA</dc:creator>
+            <dc:creator>ESA/Hubble</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 23 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+How massive can a normal star be?
+
+Estimates made from distance, brightness and standard solar models had given one star in the
+open cluster Pismis 24 over
+200 times the mass of our
+Sun,
+making it one of the
+most massive stars known]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/Ngc6357_Webb_960.jpg" name="imagename1" alt="Stars dot the frame that has a blue background.
+Covering the lower part of the image, and the far
+right, are brown and tan nebular structures.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+How massive can a normal star be?
+
+Estimates made from distance, brightness and standard <a href="http://spiff.rit.edu/classes/phys230/lectures/star_age/star_age.html">solar models</a> had given one star in the
+<a href="open_clusters.html">open cluster</a> Pismis 24 over
+<a href="https://en.wikipedia.org/wiki/NGC_6357#Pismis_24">200 times</a> the mass of our
+<a href="https://science.nasa.gov/sun/">Sun</a>,
+making it one of the
+<a href="https://en.wikipedia.org/wiki/List_of_most_massive_stars">most massive stars</a> known.
+
+This <a href="https://science.nasa.gov/universe/stars/">star</a> is the brightest object
+<a href="https://www.youtube.com/watch?v=iLbY7PYzku8">located</a>
+in the central <a href="https://t3.ftcdn.net/jpg/08/33/26/14/360_F_833261466_b88xwq428xBEi2IEabTgX9jXOGjozkXR.jpg">cavity</a> near the bottom center of the
+<a href="https://webbtelescope.org/contents/news-releases/2025/news-2025-136">featured image</a> taken with the
+<a href="https://science.nasa.gov/mission/webb/">Webb Space Telescope</a> in
+<a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared</a> light.
+
+For comparison, a
+<a href="https://www.htmldog.com/techniques/rollovers/">rollover</a> image from the
+<a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a>
+is also featured in
+<a href="https://science.nasa.gov/ems/09_visiblelight/">visible</a> light.
+
+Close inspection of the
+<a href="https://esawebb.org/news/weic2518/">images</a>,
+however, has shown that Pismis 24-1 derives its brilliant luminosity
+<a href="https://www.spacetelescope.org/news/heic0619/">not from a single star</a> but from
+<a href="https://ui.adsabs.harvard.edu/abs/2007ApJ...660.1480M/abstract">three</a> at least.
+
+<a href="ap160205.html">Component stars</a>
+would still remain near 100 solar masses,
+<a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...647A.154B/abstract">making</a> them among the more
+<a href="https://en.wikipedia.org/wiki/List_of_most_massive_stars">massive stars</a> currently on record.
+
+Toward the bottom of the image,
+<a href="http://asterisk.apod.com/viewtopic.php?f=24&amp;t=18010">stars</a>
+are still forming in the associated
+<a href="emission_nebulae.html">emission nebula</a>
+<a href="ap081009.html">NGC 6357</a>.
+
+Appearing perhaps like a <a href="http://upload.wikimedia.org/wikipedia/commons/6/65/Catedral_Metropolitana_de_Sao_Paulo_1_Brasil-edit-01.jpg">Gothic cathedral</a>,
+energetic stars near the center appear to be
+<a href="http://cdn.images.express.co.uk/img/dynamic/1/590x/cat-439127.jpg">breaking out</a>
+and illuminating a
+<a href="ap231224.html">spectacular cocoon</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/Ngc6357_Webb_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Equinox at Saturn]]></title>
+            <link>https://apod.nasa.gov/apod/ap250922.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250922.html</guid>
+            <dc:creator>Imran Sultan</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 22 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+On Saturn, the rings tell you the season]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/Saturn6Years_Sultan_960.jpg" alt="The planet Saturn is pictured 6 times in a horizonal
+column, labelled by years with 2020 at the top and
+2025 at the bottom. As the years progress, Saturn's
+ring appear less prominent.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+On Saturn, the rings tell you the season.
+
+On <a href="https://science.nasa.gov/earth/facts/">Earth</a>, today marks an equinox, the time when the
+<a href="https://www.nasa.gov/wp-content/uploads/2015/06/equator_.png">Earth's equator</a> tilts directly toward the Sun.
+
+Since
+<a href="ap180424.html">Saturn's grand rings</a>
+orbit along the planet's equator,
+<a href="https://spaceplace.nasa.gov/saturn-rings/en/">these rings</a> appear most prominent --
+from the direction of the Sun -- when the spin axis of
+Saturn points toward the
+<a href="https://science.nasa.gov/sun/">Sun</a>.
+
+Conversely, when
+<a href="https://science.nasa.gov/saturn/">Saturn</a>'s
+spin axis points to the side, an equinox occurs,
+and the edge-on rings are hard to see from not only the Sun -- but
+<a href="ap220206.html">Earth</a>.
+
+In the
+<a href="https://www.instagram.com/p/DOuLq6ADsV4/">featured montage</a>, images of Saturn between the years of
+<a href="ap250429.html">2020 and 2025</a>
+have been superposed to show the giant planet passing,
+with this year's equinox, from summer in the north to summer in the south.
+
+<a href="https://earthsky.org/astronomy-essentials/saturn-at-opposition-closest-brightest-best/">Yesterday</a>, Saturn was coincidently about
+<a href="https://assets3.thrillist.com/v1/image/3079021/720x960/scale;webp=auto;jpeg_quality=60.jpg">as close as it gets</a> to planet Earth,
+and so this month the
+<a href="ap200419.html">ringed giant's orb</a> is relatively bright and
+<a href="https://science.nasa.gov/solar-system/whats-up-september-2025-skywatching-tips-from-nasa/">visible throughout</a> the night.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/Saturn6Years_Sultan_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Equinox Sunset]]></title>
+            <link>https://apod.nasa.gov/apod/ap250921.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250921.html</guid>
+            <dc:creator>Luca Vanzella</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 21 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Does the Sun set in the same direction every day?
+
+No, the direction of sunset depends on the time of the year]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/SunsetMonths_Vanzella_1080.jpg" alt="A city skyline is shown behind some hills and a river.
+The path of the Sun is shown for several times during a year.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Does the Sun set in the same direction every day?
+
+No, the direction of sunset depends on the time of the year.
+
+Although the Sun always sets approximately toward the west, on an
+<a href="https://en.wikipedia.org/wiki/Equinox">equinox</a>
+like tomorrow the Sun sets directly
+<a href="ap160320.html">toward the west</a>.
+
+After tomorrow's September equinox, the Sun will set
+increasingly toward the southwest,
+reaching its maximum displacement at the December
+<a href="https://scijinks.gov/solstice/">solstice</a>.
+
+Before tomorrow's September equinox,
+<a href="https://science.nasa.gov/sun/facts/">the Sun</a>
+had set toward the northwest,
+reaching its maximum displacement at the June
+<a href="https://www.earthobservatory.nasa.gov/images/6125/winter-and-summer-solstice">solstice</a>.
+
+The <a href="https://www.flickr.com/photos/53851348@N05/50060841252/">featured time-lapse image</a> shows <a href="https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy80MTY0OTM1L29yaWdpbi5qcGciLCJleHBpcmVzX2F0IjoxNjU2MzkwNjUzfQ.oEzGneq4AlUBqfkKM3hSug_FIsNxZmOoXkX9emNOF2g/img.jpg?width=980">seven bands</a> of the Sun
+setting one day each month from 2019 December through 2020 June.
+
+These image sequences were taken from
+<a href="https://youtu.be/COtpTM1MpAA">Alberta</a>,
+<a href="https://en.wikipedia.org/wiki/Canada">Canada</a> --
+well north of the Earth's equator -- and feature the city of
+<a href="https://youtu.be/sOiBfm_fuu4">Edmonton</a> in the foreground.
+
+The <a href="ap200212.html">middle band</a> shows the Sun
+setting during an equinox -- in March.
+
+From <a href="ap160922.html">this location</a>, the Sun will set along this same
+<a href="https://en.wikipedia.org/wiki/Equinox_(Bulgarian_band)">equinox band</a> again tomorrow.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/SunsetMonths_Vanzella_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Gibbous vs Crescent]]></title>
+            <link>https://apod.nasa.gov/apod/ap250920.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250920.html</guid>
+            <dc:creator>Luca Bartek</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 20 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+Early risers around planet
+Earth have enjoyed
+a shining crescent Moon near brilliant Venus,
+close to the eastern horizon in recent morning twilight skies]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/20250919_Moon_Venus_logoC1052.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+Early risers around planet
+<a href="https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/">Earth have enjoyed</a>
+a shining crescent Moon near brilliant Venus,
+close to the eastern horizon in recent morning twilight skies.
+
+And yesterday, on September 19,
+skygazers watching from some locations in
+Earth's northern hemisphere were also able to witness
+Venus, in the inner planet's waxing
+<a href="ap240108.html">gibbous phase</a>,
+pass behind the Moon's
+<a href="ap231116.html">waning crescent</a>.
+
+In fact,
+<a href="https://www.instagram.com/the_space_koala/p/DOyd9I3CNaW/">this telescopic snapshot</a>
+was taken moments before
+<a href="https://in-the-sky.org/news.php?id=20250919_16_100">that occultation</a>
+of gibbous Venus by the crescent Moon began.
+
+The close-up view of the beautiful celestial alignment
+records Venus approaching part of the Moon's sunlit edge
+in clear daytime skies from the Swiss Alps.
+
+<a href="https://science.nasa.gov/eclipses/future-eclipses/">Tomorrow</a>,
+the Sun will pass behind a New Moon.
+
+But to witness that partial solar eclipse on September 21, skygazers will
+<a href="https://www.timeanddate.com/eclipse/solar/2025-september-21">need to watch</a>
+from locations in planet Earth's southern hemisphere.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/20250919_Moon_Venus_logoC1052.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The NGC 6914 Complex]]></title>
+            <link>https://apod.nasa.gov/apod/ap250919.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250919.html</guid>
+            <dc:creator>Tommy Lease</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 19 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+A study in contrasts,
+this colorful cosmic skyscape
+features
+stars, dust, and glowing gas
+in the vicinity of NGC 6914]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/NGC6914_1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+A study in contrasts,
+<a href="https://www.instagram.com/colorado_astro/p/DOqovC8kZC4/">this colorful cosmic skyscape</a>
+features
+<a href="https://www.nasa.gov/missions/roman-space-telescope/how-nasas-roman-mission-will-unveil-our-home-galaxy-using-cosmic-dust/">stars, dust, and glowing gas</a>
+in the vicinity of NGC 6914.
+
+The
+<a href="https://app.astrobin.com/i/mrfz6c">interstellar complex of nebulae</a>
+lies some 6,000 light-years away,
+toward the high-flying northern constellation
+<a href="ap070920.html">Cygnus and the plane</a> of our Milky Way Galaxy.
+
+Obscuring interstellar dust clouds appear in
+silhouette while reddish hydrogen
+<a href="http://astronomy.swin.edu.au/cosmos/E/Emission+Nebula">emission nebulae</a>,
+along with the dusty blue
+<a href="http://astronomy.swin.edu.au/cosmos/E/Reflection+Nebula">reflection nebulae</a>,
+fill the cosmic canvas.
+
+Ultraviolet radiation from the massive, hot, young stars of the
+extensive
+<a href="http://arxiv.org/abs/1003.2463">Cygnus OB2</a>
+association ionize the region's atomic
+<a href="ap051223.html">hydrogen gas</a>, producing
+the characteristic red glow as protons and electrons recombine.
+
+Embedded Cygnus OB2 stars also provide the
+blue starlight strongly reflected by the dust clouds.
+
+The over one degree wide telescopic field of view spans
+about 100 light-years at the estimated distance of NGC 6914.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/NGC6914_1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Comet C/2025 R2 (SWAN)]]></title>
+            <link>https://apod.nasa.gov/apod/ap250918.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250918.html</guid>
+            <dc:creator>Team Ciel Austral</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 18 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+A new visitor
+from the outer
+Solar System,
+comet
+C/2025 R2 (SWAN) also
+known as SWAN25B was only discovered late last week, on September 11]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/C2025R2_1066.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="ap250916.html">A new visitor</a>
+from the outer
+<a href="https://science.nasa.gov/solar-system/">Solar System</a>,
+comet
+<a href="https://earthsky.org/space/new-comet-swan25b-2025/">C/2025 R2 (SWAN) also</a>
+known as SWAN25B was only discovered late last week, on September 11.
+
+That's just a day before the comet reached perihelion,
+its closest approach to the Sun.
+
+<a href="https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)#Observational_history">First spotted by Vladimir Bezugly</a>
+in images from the SWAN instrument on the
+<a href="https://science.nasa.gov/mission/soho/">sun-staring SOHO</a>
+spacecraft, the comet was surprisingly bright but understandably
+difficult to see against the Sun's glare.
+
+Still close to the Sun on the sky, the greenish
+<a href="https://spaceplace.nasa.gov/comets/en/">coma and tail</a>
+of  C/2025 R2 (SWAN) are captured in
+<a href="https://app.astrobin.com/i/i5qsgj">this telescopic snapshot</a>
+from September 17.
+
+Spica, alpha star of the constellation Virgo, shines just beyond
+the upper left edge of the frame while
+the comet is about 6.5 light-minutes from planet Earth.
+
+Near the western horizon after sunset and slightly
+<a href="https://cobs.si/obs_list?id=2659">easier to see</a>
+in binoculars from the southern hemisphere,
+this comet SWAN will pass near
+<a href="ap040514.html">Zubenelgenubi</a>,
+alpha star of Libra, on October 2.
+
+<a href="https://theskylive.com/c2025r2-info">C/2025 R2 (SWAN)</a>
+is scheduled to make its closest approach to our
+fair planet around October 20.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/C2025R2_1066.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nebulas and Clusters in Sagittarius]]></title>
+            <link>https://apod.nasa.gov/apod/ap250917.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250917.html</guid>
+            <dc:creator>J. De Winter</dc:creator>
+            <dc:creator>C. Humbert</dc:creator>
+            <dc:creator>C. Robert</dc:creator>
+            <dc:creator>V. Sabet</dc:creator>
+            <dc:creator>Ogetay Kayali</dc:creator>
+            <dc:creator>MTU</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 17 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Can you spot famous celestial objects in this image?
+
+18th-century astronomer
+Charles Messier cataloged only two of them: the bright
+Lagoon Nebula (M8) at the bottom, and the colorful
+Trifid Nebula (M20) at the upper right]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/SagNebs_DeWinter_960.jpg" alt="A starfield surrounds a several large nebulas
+that appear mostly red but also white and blue.
+Dark dust and blue filaments also populate the frame.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Can you spot famous celestial objects in this image?
+
+18th-century astronomer
+<a href="https://science.nasa.gov/people/explore-the-night-sky-hubbleatms-messier-catalog-bio/">Charles Messier</a> cataloged only two of them: the bright
+<a href="ap250625.html">Lagoon Nebula</a> (M8) at the bottom, and the colorful
+<a href="ap240704.html">Trifid Nebula</a> (M20) at the upper right.
+
+The one on the left that resembles a
+<a href="https://people.com/thmb/-ZwPce1JwYWjaTIEYYXePkDAFWo=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(144x0:146x2)/000829300-1-166c18e3f54846d287baa774ae29b18e.jpg">cat's paw</a> is
+<a href="ap230710.html">NGC 6559</a>,
+and it is much fainter than the other two.
+
+Even harder to spot are the thin blue filaments on the left, from
+<a href="https://science.gsfc.nasa.gov/662/research/snrs.html">supernova remnant</a> (SNR G007.5-01.7).
+
+Their glow comes from small amounts of
+<a href="https://en.wikipedia.org/wiki/Doubly_ionized_oxygen">glowing oxygen atoms</a> that are so faint that it took over
+<a href="https://app.astrobin.com/i/jliezm">17 hours of exposure</a>
+with just one blue color to bring up.
+
+Framing this scene of stellar birth and death are two star clusters: the
+<a href="https://en.wikipedia.org/wiki/Open_cluster">open cluster</a>
+<a href="https://en.wikipedia.org/wiki/Messier_21">M21</a>
+just above Trifid, and the
+<a href="https://en.wikipedia.org/wiki/Globular_cluster">globular cluster</a>
+<a href="https://esahubble.org/images/potw2325a/">NGC 6544</a> at lower left.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/SagNebs_DeWinter_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New Comet SWAN25B over Mexico]]></title>
+            <link>https://apod.nasa.gov/apod/ap250916.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250916.html</guid>
+            <dc:creator>Daniel Korona</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 16 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+A newly discovered comet is already visible with binoculars]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/Swan25B_Korona_960.jpg" alt="A starfield is seen above a horizon and an
+orange sunset. In the starfield, near the horizon,
+is a comet with a green head and long tail.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+A newly discovered comet is already visible with binoculars.
+
+The comet,
+<a href="https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)">C/2025 R2 (SWAN)</a> and nicknamed SWAN25B,
+is brightening significantly as it emerges from the
+Sun's direction and might soon become visible on your smartphone --
+if not
+<a href="https://media.istockphoto.com/id/1128004359/photo/close-up-scottish-fold-cat-head-with-shocking-face-and-wide-open-eyes-frighten-or-surprised.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=HglQ8Nf1PslTuI91T-dfhkln-iEbchjqfhGKCWTbaxg=">your eyes</a>.
+
+Although the brightnesses of
+<a href="https://science.nasa.gov/solar-system/comets/">comets</a> are notoriously hard to predict,
+many comets appear brighter as they approach the Earth, with
+<a href="https://earthsky.org/space/new-comet-swan25b-2025/">SWAN25B</a> reaching only a quarter of the Earth-Sun distance near October 19.
+
+Nighttime <a href="ap040808.html">skygazers</a>
+will also be watching for a
+<a href="https://skyandtelescope.org/astronomy-news/new-comet-swan25-pops-out-from-behind-the-sun/">SWAN25B</a>-spawned meteor shower around
+October 5 when our Earth passes through the plane of the
+<a href="ap240811.html">comet's orbit</a>.
+
+The unexpectedly
+<a href="https://theskylive.com/articles/2025/09/comet-swan25b-updates">bright comet</a> was discovered by an
+amateur astronomer in images of the
+<a href="https://soho.nascom.nasa.gov/data/summary/swan/">SWAN</a> instrument on
+<a href="https://www.nasa.gov/">NASA</a>'s
+<a href="https://soho.nascom.nasa.gov/about/about.html">SOHO satellite</a>.
+
+The comet is currently best observed in southern skies but is slowly moving north.
+
+The featured image was captured at sunset three days ago
+just above the western horizon in
+<a href="https://youtu.be/JiIIAFeW56E">Zacatecas</a>,
+<a href="https://en.wikipedia.org/wiki/Mexico">Mexico</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/Swan25B_Korona_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Planets of the Solar System: Tilts and Spins]]></title>
+            <link>https://apod.nasa.gov/apod/ap250914.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250914.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>James O&apos;Donoghue</dc:creator>
+            <dc:creator>U. Reading</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 14 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+How does your favorite planet spin?
+
+Does it spin rapidly around a nearly vertical axis, or horizontally, or backwards?
+
+The featured video animates
+NASA images of
+all eight planets in
+our Solar System to show them
+spinning side-by-side
+for an easy comparison]]></description>
+            <content:encoded><![CDATA[<iframe width="960" height="540" src="https://www.youtube.com/embed/my1euFQHH-o?rel=0" frameborder="0" allow="autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe><br><b> Explanation: </b>
+How does your favorite planet spin?
+
+Does it spin rapidly around a nearly vertical axis, or horizontally, or backwards?
+
+The <a href="https://www.youtube.com/watch?v=my1euFQHH-o">featured video</a> animates
+<a href="https://www.nasa.gov/">NASA</a> images of
+<a href="ap060828.html">all eight planets</a> in
+<a href="https://science.nasa.gov/solar-system/solar-system-facts/">our Solar System</a> to show them
+<a href="https://youtu.be/qhJrpzsKEXo">spinning side-by-side</a>
+for an easy comparison.
+
+In the
+<a href="https://www.youtube.com/embed/my1euFQHH-o">time-lapse video</a>,
+a day on Earth -- one Earth rotation -- takes just a few seconds.
+
+<a href="https://science.nasa.gov/jupiter/">Jupiter</a> rotates the fastest, while
+<a href="https://science.nasa.gov/venus/">Venus</a> spins not only the slowest (can you see it?),
+but backwards.
+
+The inner rocky planets across the top underwent
+<a href="https://www.youtube.com/watch?v=lEIGjXbtQwY">dramatic</a>
+spin-altering collisions during the early days of the Solar System.
+
+Why planets spin and tilt as they do remains a
+<a href="http://allwallps.com/bin/02/54/72a.jpg">topic of research</a>
+with much insight gained from modern
+<a href="https://ui.adsabs.harvard.edu/abs/2001Natur.411..767C/abstract">computer modeling</a> and the recent discovery and analysis of hundreds of
+<a href="https://science.nasa.gov/exoplanets/">exoplanets</a>:
+planets <a href="ap151205.html">orbiting other stars</a>.]]></content:encoded>
+            <enclosure url="https://img.youtube.com/vi/my1euFQHH-o/sddefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Star Trails over One-Mile Radio Telescope]]></title>
+            <link>https://apod.nasa.gov/apod/ap250913.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250913.html</guid>
+            <dc:creator>Joao Yordanov Serralheiro</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 13 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+The steerable 60 foot diameter dish antenna of the
+One-Mile Telescope at
+Mullard Radio Astronomy Observatory,
+Cambridge, UK, is
+pointing skyward
+in this evocative night-skyscape]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/StarTrailsOne-MileRadioTelescope1050.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+The steerable 60 foot diameter dish antenna of the
+One-Mile Telescope at
+<a href="https://en.wikipedia.org/wiki/Mullard_Radio_Astronomy_Observatory">Mullard Radio Astronomy Observatory</a>,
+Cambridge, UK, is
+<a href="https://www.joaoysphotography.com/portfolio?pgid=izo2cln4-f5684d4a-6f79-49cd-a911-84e93c45d8d0">pointing skyward</a>
+in this evocative night-skyscape.
+
+To capture the dramatic scene, consecutive 30 second exposures
+were recorded over a period of 90 minutes.
+
+Combined, the exposures reveal a background of gracefully arcing
+star trails that
+reflect planet Earth's daily <a href="ap090909.html">rotation on
+its axis</a>.
+
+The <a href="ap250605.html">North Celestial Pole</a>,
+the extension of
+Earth's axis of rotation into space, points near Polaris,
+the <a href="ap110514.html">North Star</a>.
+
+That's the bright star that creates the short trail
+near the center of the <a href="ap100212.html">concentric arcs</a>.
+
+But the
+<a href="https://en.wikipedia.org/wiki/One-Mile_Telescope">historic One-Mile Telescope</a>
+array also relied on planet Earth's rotation to operate.
+
+Exploring the universe at <a href="ap180713.html">radio wavelengths</a>,
+it was the first radio telescope to use
+Earth-rotation aperture synthesis.
+
+<a href="https://ui.adsabs.harvard.edu/abs/1973IEEEP..61.1211F/abstract">That technique</a>
+uses the rotation of the Earth to change the relative orientation of
+the telescope array and celestial radio sources
+to create high resolution
+<a href="https://public.nrao.edu/vlass/">radio maps of the sky</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/StarTrailsOne-MileRadioTelescope1050.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Lunar Eclipse in Two Hemispheres]]></title>
+            <link>https://apod.nasa.gov/apod/ap250912.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250912.html</guid>
+            <dc:creator>Zhouyue Zhu</dc:creator>
+            <dc:creator>Lucy Yunxi Hu</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 12 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+September's total lunar eclipse
+is tracked across night skies
+from both the northern and southern hemispheres of
+planet Earth
+in these two dramatic timelapse series]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/APODtwo_hemisphere_combined_no_text1065.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://earthsky.org/astronomy-essentials/total-lunar-eclipse-september-7-2025/">September's total lunar eclipse</a>
+is tracked across night skies
+from both the northern and southern hemispheres of
+<a href="https://science.nasa.gov/earth/">planet Earth</a>
+in these two dramatic timelapse series.
+
+In the northern hemisphere sequence (top panel)
+the Moon’s trail arcs from the upper left to the lower right.
+
+It passes below bright planet Saturn, seen under mostly clear skies
+from the international campus of Zhejiang University in China at
+about 30 degrees north latitude.
+
+In contrast, the southern hemisphere view
+from Lake Griffin, Canberra, Australia at 35 degrees south latitude,
+records the Moon’s trail from the upper right to the lower left.
+
+Multiple <a href="ap250727.html">lightning flashes</a> from
+thunderstorms near the horizon appear reflected in the lake.
+
+Both sequences were photographed with 16mm wide-angle lenses
+and both cover
+<a href="https://science.nasa.gov/moon/eclipses/">the entire eclipse</a>,
+with the darkened red Moon totally immersed in Earth's
+<a href="ap250911.html">umbral shadow</a> near center.
+
+But the different orientations of the Moon’s path across the sky
+reveal the perspective shifts caused by the views from
+<a href="ap100115.html">northern vs. southern latitudes</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/APODtwo_hemisphere_combined_no_text1065.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Umbra of Earth]]></title>
+            <link>https://apod.nasa.gov/apod/ap250911.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250911.html</guid>
+            <dc:creator>Wang Letian</dc:creator>
+            <dc:creator>Eyes at Night</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 11 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+The dark, inner shadow of planet Earth
+is called the umbra]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/UmbraEarth1050.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+The dark, inner shadow of planet Earth
+is called <a href="ap060909.html">the umbra</a>.
+
+Shaped like a cone extending into space, it has a
+circular cross section most easily seen during a
+<a href="https://solarsystem.nasa.gov/moons/earths-moon/lunar-eclipses/">lunar
+eclipse</a>.
+
+And on the night of September 7/8 the
+<a href="https://earthsky.org/astronomy-essentials/total-lunar-eclipse-september-7-2025/">Full Moon passed</a>
+near the center of Earth's umbral cone,
+<a href="ap190125.html">entertaining</a>
+eclipse watchers around much of our fair planet,
+including parts of Antarctica, Australia, Asia, Europe, and Africa.
+
+Recorded from Zhangjiakou City, China,
+this timelapse composite image uses
+successive pictures from
+<a href="https://science.nasa.gov/moon/eclipses/">the total lunar eclipse</a>,
+progressing right to left, to reveal the curved cross-section of the
+<a href="ap080820.html">umbral shadow</a> sliding across the Moon.
+
+Sunlight scattered by the atmosphere into Earth's umbra
+causes the lunar surface to appear reddened during totality.
+
+But close to the umbra's edge, the limb of the eclipsed Moon shows a
+distinct blue hue.
+
+<a href="ap151003.html">The blue eclipsed</a>
+moonlight originates as rays of sunlight
+pass through layers high in the upper stratosphere,
+colored by ozone that scatters red light and transmits blue.
+
+In the total phase of this
+<a href="https://en.wikipedia.org/wiki/Lunar_eclipse#Total_lunar_eclipse">leisurely lunar eclipse</a>,
+the Moon was completely within the Earth's umbra for about 83 minutes.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/UmbraEarth1050.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Great Lacerta Nebula]]></title>
+            <link>https://apod.nasa.gov/apod/ap250910.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250910.html</guid>
+            <dc:creator>Ian Moehring</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 10 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+It is one of the largest nebulas on the sky -- why isn't it better known?
+
+Roughly the same angular size as the
+Andromeda Galaxy, the Great Lacerta Nebula can be found toward the
+constellation of the Lizard (Lacerta)]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/GrLacerta_Moehring_960.jpg" alt="A starfield surrounds a large red nebula.
+The nebula has many flowing waves and folds.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+It is one of the largest nebulas on the sky -- why isn't it better known?
+
+Roughly the same angular size as the
+<a href="https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/">Andromeda Galaxy</a>, the Great Lacerta Nebula can be found toward the
+<a href="https://astro4edu.org/resources/diagram/YQ69V022qi60/">constellation of the Lizard (Lacerta)</a>.
+
+The <a href="https://en.wikipedia.org/wiki/Emission_nebula">emission nebula</a> is difficult to see with
+wide-field binoculars because
+<a href="https://en.wikipedia.org/wiki/List_of_the_most_distant_astronomical_objects">it is so faint</a>, but also usually
+<a href="https://www.reddit.com/r/pics/comments/4vi9kq/find_a_cat/">difficult to see</a> with a
+large telescope because it is so great in angle -- spanning about three
+<a href="https://www.geogebra.org/m/atq6mr3a">degrees</a>.
+
+The depth, breadth,
+<a href="https://science.nasa.gov/ems/03_behaviors/">waves</a>, and beauty of the nebula -- cataloged as
+<a href="https://www.astrobin.com/6egtl5/">Sharpless 126 (Sh2-126)</a> --
+can best be seen and appreciated with a
+<a href="ap200329.html">long duration camera exposure</a>.
+
+The featured image is one such combined exposure -- in this case
+taken over three nights in August through dark skies in
+<a href="https://youtu.be/TWA_2KnNjb4">Moses Lake</a>,
+<a href="https://en.wikipedia.org/wiki/Washington_(state)">Washington</a>,
+<a href="https://en.wikipedia.org/wiki/United_States">USA</a>.
+
+The <a href="ap161024.html">hydrogen</a> gas in the Great Lacerta Nebula
+<a href="https://en.wikipedia.org/wiki/Hydrogen-alpha">glows red</a> because it is excited by light from the bright star
+<a href="https://open.spotify.com/episode/6KLAtMAMknWsqpvmMHna0C">10 Lacertae</a>, one of the bright blue stars
+just to the left of the red-glowing nebula's center.
+
+Most of the stars and nebula are about 1,200
+<a href="https://spaceplace.nasa.gov/light-year/en/">light years</a> distant.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/GrLacerta_Moehring_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Up from the Earth: Gigantic Jet Lightning]]></title>
+            <link>https://apod.nasa.gov/apod/ap250909.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250909.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>Expedition 73</dc:creator>
+            <dc:creator>Nicole Ayers</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 09 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What's that rising up from the Earth?
+
+When circling the Earth on the
+International Space Station early in
+July,
+astronaut
+Nicole Ayers
+saw an unusual type of lightning rising up from the Earth:
+a gigantic jet]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/JetIss_nasa_960.jpg" alt="An image of Earth from space shows an unusual
+multi-colored jet in the middle of the frame.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What's that rising up from the Earth?
+
+When circling the Earth on the
+<a href="https://www.nasa.gov/international-space-station/">International Space Station</a> early in
+<a href="https://en.wikipedia.org/wiki/Expedition_73">July</a>,
+astronaut
+<a href="https://www.nasa.gov/people/nasa-astronaut-nichole-ayers/">Nicole Ayers</a>
+saw an unusual type of lightning rising up from the Earth:
+a <a hrf="https://en.wikipedia.org/wiki/Upper-atmospheric_lightning#Gigantic_jets">gigantic jet</a>.
+
+The powerful jet appears near the center of the
+<a href="https://science.nasa.gov/science-research/heliophysics/a-gigantic-jet-caught-on-camera-a-spritacular-moment-for-nasa-astronaut-nicole-ayers/">featured image</a> in red, white, and blue.
+<a href="ap160823.html">Giant jet lightning</a>
+has only been known about for the past 25 years.
+
+The atmospheric jets are associated with
+thunderstorms and extend upwards towards
+<a href="https://science.nasa.gov/earth/10-things-to-know-about-the-ionosphere/">Earth's ionosphere</a>.
+
+The lower part of
+<a href="https://x.com/Astro_Ayers/status/1940810789830451563">the frame</a> shows the
+<a href="ap220213.html">Earth at night</a>,
+with Earth's thin atmosphere tinted green from airglow.
+
+<a href="ap130331.html">City lights</a> are visible,
+sometimes resolved, but usually
+creating diffuse white glows in intervening clouds.
+
+The top of the frame reveals
+<a href="ap250302.html">distant</a> stars in the
+<a href="ap200408.html">dark night</a> sky.
+
+The nature of
+<a href="ap210929.html">gigantic jets</a>
+and their possible association with other types of
+<a href="https://skybrary.aero/articles/transient-luminous-events-tles">Transient Luminous Events</a> (TLEs) such as
+<a href="https://en.wikipedia.org/wiki/Upper-atmospheric_lightning#Blue_jets">blue jets</a> and
+<a href="ap231002.html">red sprites</a> remain <a href="https://gladdogsnation.com/cdn/shop/articles/iStock-682143832_800x.jpg">active topics of research</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/JetIss_nasa_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[IRAS 04302: Butterfly Disk Planet Formation]]></title>
+            <link>https://apod.nasa.gov/apod/ap250908.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250908.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>CSA</dc:creator>
+            <dc:creator>Webb</dc:creator>
+            <dc:creator>M. Villenave</dc:creator>
+            <dc:creator>et al.</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 08 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+This butterfly can hatch planets]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/IrasDisk_Webb_1080.jpg" alt="A starfield surrounds a nebula with a vertical brown bar
+across its center. Gas and dust fan out from the bar
+making the nebula appear like a colorful butterfly.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+This butterfly can hatch planets.
+
+The nebula fanning out from the star
+<a href="https://esawebb.org/videos/potm2508a/">IRAS 04302+2247</a>
+may look like the wings of a <a href="https://en.wikipedia.org/wiki/Butterfly#/media/File:Maculinea_arion_Large_Blue_Upperside_SFrance_2009-07-18.jpg">butterfly</a>,
+while the vertical brown stripe down the center
+may look like the butterfly's body -- but
+<a href="https://ui.adsabs.harvard.edu/abs/2024ApJ...961...95V/abstract">together they indicate</a> an active
+<a href="https://science.nasa.gov/exoplanets/how-do-planets-form/">planet-forming system</a>.
+
+The
+<a href="https://esawebb.org/images/potm2508a/">featured picture</a> was captured recently in
+<a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared light</a> by the
+<a href="https://science.nasa.gov/mission/webb/">Webb Space Telescope</a>.
+
+Pictured, the vertical disk is thick with the gas and
+<a href="https://en.wikipedia.org/wiki/Cosmic_dust">dust</a>
+from which planets form.
+
+The disk shades
+<a href="https://science.nasa.gov/ems/09_visiblelight/">visible</a> and (most) infrared light from the central star,
+allowing a good view of the surrounding dust that
+<a href="ap121026.html">reflects</a> out light.
+
+In the next few million years, the
+<a href="ap230511.html">dust disk</a> will likely
+<a href="ap250827.html">fragment into rings</a>
+through the gravity of newly hatched planets.
+
+And a <a href="https://cdn.mos.cms.futurecdn.net/cqaVRijvu7UFERhoD2cWpH.png">billion years from now</a>,
+the remaining gas and dust will likely dissipate,
+leaving mainly the planets -- like in
+<a href="https://eyes.nasa.gov/apps/solar-system/#/home">our Solar System</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/IrasDisk_Webb_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[All the Water on Planet Earth]]></title>
+            <link>https://apod.nasa.gov/apod/ap250907.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250907.html</guid>
+            <dc:creator>Woods Hole Oceanographic Institution</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 07 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+How much of planet Earth is made of water?
+
+Very little, actually]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/WaterlessEarth2_woodshole_960.jpg" alt="An illustration of planet Earth is shown where the
+Earth is tan and has no water shown on its surface. In
+the foreground are several small blue spheres showing how
+much water is known to reside on our planet.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+How much of planet Earth is made of water?
+
+Very little, actually.
+
+Although
+<a href="https://www.youtube.com/watch?v=moSBExlLu2M">oceans of water</a> cover about 70 percent of Earth's surface, these oceans are
+<a href="http://www.cliffshade.com/colorado/images/earth_anatomy.gif">shallow compared</a> to the Earth's radius.
+
+The <a href="https://www.usgs.gov/media/images/how-much-water-there-earth-0">featured illustration</a>
+shows what would happen if all of
+<a href="https://www.usgs.gov/media/images/all-earths-water-a-single-sphere">the water</a> on or near the surface of the Earth were bunched up into a
+<a href="https://i.redd.it/n6ujzlqv19p51.jpg">ball</a>.
+
+The radius of this ball would be only about 700 kilometers,
+less than half the radius of the
+<a href="https://science.nasa.gov/moon/">Earth's Moon</a>, and slightly smaller than Saturn's moon
+<a href="https://en.wikipedia.org/wiki/Rhea_(moon)">Rhea</a> which, like many moons in our outer
+<a href="https://science.nasa.gov/solar-system/">Solar System</a>, is mostly water ice.
+
+The next smallest ball depicts all of
+<a href="ap220206.html">Earth</a>'s liquid fresh water, while the tiniest ball
+shows the volume of all of Earth's
+<a href="ap181218.html">fresh-water lake</a>s and
+<a href="ap180826.html">river</a>s.
+
+How any of this
+<a href="https://en.wikipedia.org/wiki/Origin_of_water_on_Earth">water came</a> to be on
+<a href="ap970316.html">the Earth</a> and whether any significant amount is
+trapped far
+<a href="https://ssec.si.edu/stemvisions-blog/there-ocean-below-your-feet">beneath Earth</a>'s surface remain
+<a href="https://arxiv.org/abs/2503.17906">topic</a>s of research.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/WaterlessEarth2_woodshole_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sardinia Sunset]]></title>
+            <link>https://apod.nasa.gov/apod/ap250906.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250906.html</guid>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 06 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+When the sun sets on September 7,
+the Full Moon will rise]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/MangiabarcheTramonto1060.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://earthsky.org/astronomy-essentials/total-lunar-eclipse-september-7-2025/">When the sun sets on September 7</a>,
+the Full Moon will rise.
+
+And on that date denizens around much of our fair planet,
+including parts of Antarctica, Australia, Asia, Europe, and Africa
+can witness a total lunar eclipse, with the Moon
+completely immersed in Earth's shadow.
+
+As the bright Full Moon first enters Earth's shadow
+it will darken, finally taking on a
+<a href="ap250325.html">reddish hue during</a>
+the total eclipse phase.
+
+In fact, the color of the Moon during a total lunar eclipse
+is due to reddened light from sunrises and sunsets
+<a href="https://svs.gsfc.nasa.gov/4341">around planet Earth</a>.
+
+The reddened sunlight is scattered by a dense atmosphere into the planet's
+otherwise dark central shadow.
+
+When the sun set on August 22,
+this telephoto snapshot of red skies, blue sea, and the Mangiabarche
+Lighthouse was captured from Sant'Antioco, Sardinia, Italy.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/MangiabarcheTramonto1060.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[47 Tucanae: Globular Star Cluster]]></title>
+            <link>https://apod.nasa.gov/apod/ap250905.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250905.html</guid>
+            <dc:creator>Carlos Taylor</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 05 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+Also known as NGC 104,
+47 Tucanae is a jewel of the southern sky]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/crtastro_0352_1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+Also <a href="http://www.messier.seds.org/xtra/ngc/n0104.html">known as NGC 104</a>,
+47 Tucanae is a jewel of the southern sky.
+
+Not a star but a dense cluster of stars,
+it roams the halo of our Milky Way Galaxy along with some 200 other
+<a href="http://en.wikipedia.org/wiki/Globular_cluster">globular star
+clusters</a>.
+
+The second brightest globular cluster
+(after <a href="ap230316.html">Omega Centauri</a>)
+as seen from planet Earth, 47 Tuc lies about 13,000 light-years away.
+
+It can be spotted with the naked eye close on the sky to the
+<a href="ap100903.html">Small Magellanic Cloud</a>
+in the constellation of
+<a href="http://www.ianridpath.com/startales/tucana.html">the Toucan</a>.
+
+The dense cluster is made up of hundreds of thousands
+<a href="ap080906.html">of stars</a> in a
+volume only about 120 light-years across.
+
+<a href="ap081218.html">Red giant stars</a>
+on the outskirts of the cluster are easy to pick out as yellowish stars in this
+<a href="https://app.astrobin.com/u/CAPastrophotography?i=y6g3ax#gallery">sharp telescopic portrait</a>.
+
+Tightly packed globular star cluster 47 Tuc is also home to
+a star with the closest known
+<a href="https://www.nasa.gov/mission_pages/chandra/news/star-discovered-in-closest-known-orbit-around-likely-black-hole.html">orbit around a black hole</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/crtastro_0352_1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NGC 4565: Galaxy on Edge]]></title>
+            <link>https://apod.nasa.gov/apod/ap250904.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250904.html</guid>
+            <dc:creator>José Rodrigues</dc:creator>
+            <dc:creator>IA</dc:creator>
+            <dc:creator>OFXB</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 04 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+Magnificent spiral galaxy
+NGC 4565
+is viewed edge-on from planet Earth]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/NGC4565_APOD_sRGB1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+Magnificent spiral galaxy
+<a href="http://www.messier.seds.org/xtra/ngc/n4565.html">NGC 4565</a>
+is viewed edge-on from planet Earth.
+
+Also known as the Needle Galaxy for its narrow profile,
+bright NGC 4565 is a stop on many telescopic tours of the northern sky,
+in the faint but well-groomed constellation
+<a href="http://www.dibonsmith.com/com_con.htm">Coma Berenices</a>.
+
+<a href="https://joserodrigues.space/deep-sky/">This sharp, colorful
+image</a> reveals the galaxy's
+<a href="https://arxiv.org/abs/1810.10073">boxy, bulging</a>
+central core cut by
+<a href="https://www.nasa.gov/mission_pages/hubble/science/needle-edge.html">obscuring dust lanes</a>
+that lace NGC 4565's thin galactic plane.
+
+NGC 4565 lies around 40 million
+<a href="http://chandra.harvard.edu/photo/cosmic_distance.html">light-years</a>
+distant while the spiral galaxy itself spans some 100,000 light-years.
+
+That's about the size of our own Milky Way.
+
+Easily spotted with small telescopes,
+<a href="http://www.cloudynights.com/item.php?item_id=1059">deep sky enthusiasts</a>
+consider NGC 4565 to be a prominent celestial
+masterpiece <a href="ap080419.html">Messier missed</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/NGC4565_APOD_sRGB1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cir X-1: Jets in the Africa Nebula]]></title>
+            <link>https://apod.nasa.gov/apod/ap250903.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250903.html</guid>
+            <dc:creator>J. English</dc:creator>
+            <dc:creator>U. Manitoba</dc:creator>
+            <dc:creator>K. Gasealahwe</dc:creator>
+            <dc:creator>U. Cape Town</dc:creator>
+            <dc:creator>SARAO</dc:creator>
+            <dc:creator>MeerKAT</dc:creator>
+            <dc:creator>ThunderKAT</dc:creator>
+            <dc:creator>K. Savard</dc:creator>
+            <dc:creator>U. Oxford</dc:creator>
+            <dc:creator>et al.</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 03 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+How soon do jets form when a supernova gives birth to a neutron star?
+
+The Africa Nebula provides clues]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/CirX1_English_960.jpg" name="imagename1" alt="A nebula is shown that appears roughly the shape of Africa.
+The complex radio image shows rings and jets.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+How soon do jets form when a supernova gives birth to a neutron star?
+
+The Africa Nebula provides clues.
+
+This <a href="https://en.wikipedia.org/wiki/Supernova_remnant">supernova remnant</a> surrounds
+<a href="ap150805.html">Circinus X-1</a>, an
+<a href="https://science.nasa.gov/ems/11_xrays/">X-ray</a> emitting
+<a href="https://science.nasa.gov/universe/neutron-stars-are-weird/">neutron star</a> and the companion star it orbits.
+
+The image, from the
+<a href="https://science.uct.ac.za/thunderkat/about-us/project">ThunderKAT</a> collaboration on the
+<a href="https://www.sarao.ac.za/science/meerkat/">MeerKAT</a>
+radio telescope situated in
+<a href="https://en.wikipedia.org/wiki/South_Africa">South Africa</a>, shows the bright
+core-and-lobe structure of
+<a href="https://en.wikipedia.org/wiki/Circinus_X-1">Cir X-1</a>’s currently active
+<a href="ap230919.html">jets</a> inside the nebula.
+
+A mere 4600 years old, Cir X-1 could be the "Little Sister" of
+<a href="https://en.wikipedia.org/wiki/Microquasar">microquasar</a>
+<a href="ap200831.html">SS 433</a>*.
+
+However, the newly discovered bubble exiting from a ring-like hole in the upper right of the nebula, along with a ring to the bottom left, demonstrate that other jets previously existed.
+
+<a href="https://ui.adsabs.harvard.edu/abs/2025MNRAS.541.4011G/abstract">Computer simulations indicate</a> those jets formed within 100 years of the
+<a href="https://youtu.be/wymMn-SmALY">explosion</a> and lasted up to 1000 years.
+
+<a href="https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2F2oy3au68a8511.jpg">Surprisingly</a>, to create the observed bubble,
+the jets need to be more powerful than
+<a href="https://en.wikipedia.org/wiki/Neutron_star">young neutron star</a>s were previously thought to produce.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/CirX1_English_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Horsehead and Flame Nebulas]]></title>
+            <link>https://apod.nasa.gov/apod/ap250902.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250902.html</guid>
+            <dc:creator>Daniel Stern</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 02 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+The Horsehead
+Nebula is one of the most famous nebulae on the sky]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/OrionHorseHead_Stern_1080.jpg" name="imagename1" alt="A starfield is shown with bright and dark nebulae of
+different shapes and colors.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+The <a href="https://en.wikipedia.org/wiki/Horsehead_nebula">Horsehead
+Nebula</a> is one of the most famous nebulae on the sky.
+
+It is visible as the dark indentation to the orange
+<a href="https://en.wikipedia.org/wiki/Emission_nebula">emission nebula</a>
+at the far right of the
+<a href="https://www.instagram.com/p/DFRDLZ0uUoF/">featured picture</a>.
+
+The <a href="ap140728.html">horse-head</a>
+feature is dark because it is really an opaque
+<a href="ap030706.html">dust</a> cloud that lies in
+front of the bright
+<a href="https://astronomy.swin.edu.au/cosmos/E/emission+nebula">emission nebula</a>.
+
+Like clouds in
+<a href="https://www.nasa.gov/image-article/earths-atmospheric-layers-3/">Earth's atmosphere</a>, this cosmic cloud has assumed a
+<a href="ap240114.html">recognizable shape</a> by chance.
+
+After
+<a href="https://cdn.shopify.com/s/files/1/0272/4770/6214/articles/do-cats-get-bored-800x533.jpg">many thousands of years</a>, the internal motions of the cloud
+will surely alter its appearance.
+
+The emission <a href="ap061015.html">nebula</a>'s orange color is caused by
+<a href="https://history.aip.org/exhibits/electron/">electrons</a> recombining with
+<a href="https://home.cern/news/news/physics/proton-century">protons</a> to form
+<a href="https://periodic.lanl.gov/1.shtml">hydrogen</a> atoms.
+
+Toward the lower left of the image is the
+<a href="ap210412.html">Flame Nebula</a>,
+an orange-tinged nebula that also contains intricate
+filaments of dark dust.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/OrionHorseHead_Stern_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Callisto: Dirty Battered Iceball]]></title>
+            <link>https://apod.nasa.gov/apod/ap250901.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250901.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>JPL-Caltech</dc:creator>
+            <dc:creator>Voyager 2</dc:creator>
+            <dc:creator>License</dc:creator>
+            <dc:creator>Kevin M. Gill</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 01 Sep 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Its surface is the most densely cratered in the Solar System -- but what's inside?
+
+Jupiter's moon
+Callisto is a battered ball of dirty ice
+that is slightly smaller than the planet
+Mercury]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2509/Callisto_Voyager2Gill_960.jpg" alt="A dark spherical body is shown that has many light
+craters.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Its surface is the most densely cratered in the Solar System -- but what's inside?
+
+<a href="https://science.nasa.gov/jupiter/">Jupiter</a>'s moon
+<a href="https://science.nasa.gov/jupiter/jupiter-moons/callisto/">Callisto</a> is a battered ball of dirty ice
+that is slightly smaller than the planet
+<a href="https://science.nasa.gov/mercury/">Mercury</a>.
+
+It was visited by NASA's
+<a href="https://science.nasa.gov/mission/galileo/">Galileo spacecraft</a> in the 1990s and 2000s, but the recently reprocessed
+<a href="https://commons.wikimedia.org/wiki/File:Callisto_-_July_8_1979_(38926064465).jpg">featured image</a>
+is from a flyby of NASA's
+<a href="https://science.nasa.gov/mission/voyager/voyager-2/">Voyager 2</a> in 1979.
+
+The moon would appear darker if it weren't for the tapestry of light-colored
+<a href="https://thumbs.dreamstime.com/b/black-cat-pawing-broken-glass-window-s-paw-reaches-its-sharp-claws-visible-shards-scattered-around-creating-334701018.jpg">fractured</a> surface ice created by eons of impacts.
+
+The <a href="ap981106.html">interior of Callisto</a>
+is potentially even more interesting because therein might lie an internal layer of liquid water.
+
+This potential
+<a href="https://www.jpl.nasa.gov/news/ocean-inside-jupiters-moon-callisto-may-have-cushioned-big-impact/">underground sea</a> is a candidate to
+<a href="https://www.numberanalytics.com/blog/astrobiological-potential-of-callisto">harbor life</a> -- similar with sister moons
+<a href="ap240329.html">Europa</a> and
+<a href="ap231128.html">Ganymede</a>.
+
+Callisto is larger than
+<a href="https://en.wikipedia.org/wiki/Luna_(name)">Luna</a>,
+<a href="https://science.nasa.gov/moon/">Earth's Moon</a>, and even with its high ice content is still more massive.
+
+ESA's
+<a href="https://www.esa.int/Science_Exploration/Space_Science/Juice">JUICE</a> and NASA's
+<a href="https://science.nasa.gov/mission/europa-clipper/">Europa Clipper</a> missions are now headed
+<a href="ap170523.html">out to Jupiter</a>
+to better investigate its
+<a href="https://www.jpl.nasa.gov/images/pia01299-the-galilean-satellites/">largest moons</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2509/Callisto_Voyager2Gill_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NGC 7027: The Pillow Planetary Nebula]]></title>
+            <link>https://apod.nasa.gov/apod/ap250831.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250831.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>Hubble</dc:creator>
+            <dc:creator>Delio Tolivia Cadrecha</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 31 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What created this unusual planetary nebula?
+
+Dubbed the Pillow Nebula and the Flying Carpet Nebula,
+NGC 7027 is one of the smallest, brightest, and most unusually shaped
+planetary nebulas known]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/ngc7027_HubbleDtc_960.jpg" alt="A starfield surrounds a bright nebula. The
+nebula is somewhat rectangular like a pillow
+and is mostly white with brown filaments inside
+and blue shells surrounding.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What created this unusual planetary nebula?
+
+Dubbed the Pillow Nebula and the Flying Carpet Nebula,
+<a href="https://www.spacetelescope.org/news/heic2011/">NGC 7027</a> is one of the smallest, brightest, and most unusually shaped
+<a href="https://en.wikipedia.org/wiki/Planetary_nebula">planetary nebula</a>s known.
+
+Given its expansion rate,
+<a href="https://en.wikipedia.org/wiki/NGC_7027">NGC 7027</a> first started expanding, as visible from Earth, about 600 years ago.
+
+For much of its history, the planetary nebula has been expelling shells,
+as seen in blue in the
+<a href="https://www.instagram.com/p/BSDeLRLgthJ/">featured image</a> by the
+<a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a>.
+
+In modern times, though, for
+<a href="https://i.imgflip.com/2225wb.jpg">reasons unknown</a>,
+it began ejecting gas and dust (seen in brown) in specific directions
+that created a new pattern that seems to have
+<a href="ap210926.html">four corners</a>.
+
+What lies at the nebula's center is unknown, with
+<a href="https://ui.adsabs.harvard.edu/abs/2020AAS...23530703K/abstract">one hypothesis</a> holding it to be a
+<a href="ap060521.html">close binary star system</a>
+where one star sheds gas onto an erratic disk orbiting the other star.
+
+NGC 7027, about 3,000
+<a href="https://spaceplace.nasa.gov/light-year/">light years</a>
+away, was first discovered in 1878 and
+<a href="https://www.spacetelescope.org/videos/heic2011d/">can be seen</a>
+with a standard backyard telescope toward the
+<a href="https://earthsky.org/astronomy-essentials/definition-what-is-a-constellation-asterism">constellation</a> of the Swan
+(<a href="https://en.wikipedia.org/wiki/Cygnus_(constellation)">Cygnus</a>).]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/ngc7027_HubbleDtc_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Two Percent Moon]]></title>
+            <link>https://apod.nasa.gov/apod/ap250830.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250830.html</guid>
+            <dc:creator>Marina Prol</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 30 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+A young crescent moon can be hard to see]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/IMG_4081_1024.jpeg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="ap080411.html">A young crescent moon can be hard to see</a>.
+
+That's because
+<a href="https://svs.gsfc.nasa.gov/5415/">when the Moon shows</a>
+its crescent phase (young or old)
+it can never be far from the Sun in
+<a href="https://science.nasa.gov/skywatching/">planet Earth's sky</a>.
+
+But even though the sky is still bright,
+a slender sunlit lunar crescent is clearly visible in this
+<a href="https://www.instagram.com/marprol/p/DNyMcT_0JQb/">early evening skyscape</a>.
+
+The telephoto snapshot was captured on August 24, with the Moon very near
+the western horizon at sunset.
+
+Seen in a narrow crescent phase about 1.5 days old,
+the visible sunlit portion is a mere two percent of the surface of
+the Moon's familiar nearside.
+
+At the
+<a href="https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Maspalomas_station">Canary Islands Space Centre</a>,
+a steerable radio dish for
+<a href="https://en.wikipedia.org/wiki/File:Apollo_11_launch_day_communication_relayed_through_Canary_Station.ogg">communication with spacecraft</a>
+is tilted in the direction of the two percent Moon.
+
+The sunset sky's pastel pinkish coloring is partly due to
+fine sand and dust from the
+<a href="ap021112.html">Sahara Desert</a> blown by
+the prevailing winds.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/IMG_4081_1024.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Dark Veil in Ophiuchus]]></title>
+            <link>https://apod.nasa.gov/apod/ap250829.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250829.html</guid>
+            <dc:creator>Katelyn Beecroft</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 29 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+The diffuse
+hydrogen-alpha
+glow of emission region Sh2-27 fills this cosmic scene]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/DarkVeil_v2p1024.jpeg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+The diffuse
+<a href="https://en.wikipedia.org/wiki/Hydrogen-alpha">hydrogen-alpha</a>
+glow of emission region Sh2-27 fills this cosmic scene.
+
+The field of view spans nearly 3 degrees across
+the nebula-rich constellation Ophiuchus toward the
+<a href="ap250527.html">central Milky Way</a>.
+
+A Dark Veil of wispy interstellar dust clouds draped across the
+foreground is chiefly identified as LDN 234 and LDN 204
+from the 1962
+<a href="https://ui.adsabs.harvard.edu/abs/1962ApJS....7....1L/abstract">Catalog of Dark Nebulae</a>
+by American astronomer
+<a href="https://skyandtelescope.org/astronomy-news/beverly-turner-lynds-1929-2024/">Beverly Lynds</a>.
+
+Sh2-27 itself is the large but faint HII region surrounding
+<a href="ap240104.html">runaway O-type star</a> Zeta Ophiuchi.
+
+Along with the
+<a href="https://ui.adsabs.harvard.edu/abs/2015ApJ...800..132C/abstract">Zeta Oph</a>
+HII region, LDN 234 and LDN 204 are likely
+500 or so light-years away.
+
+At that distance, this telescopic frame would be about 25 light-years wide.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/DarkVeil_v2p1024.jpeg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Galaxies, Stars, and Dust]]></title>
+            <link>https://apod.nasa.gov/apod/ap250828.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250828.html</guid>
+            <dc:creator>Robert Eder</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 28 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+This well-composed telescopic field of view covers over a Full Moon on the
+sky toward the high-flying constellation Pegasus]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/NGC7497_Robert_Eder1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://app.astrobin.com/u/Robsi?i=4du4om#gallery">This well-composed telescopic</a> field of view covers over a Full Moon on the
+sky toward the high-flying constellation Pegasus.
+
+Of course the brighter stars show
+<a href="ap010415.html">diffraction spikes</a>, the commonly
+seen effect of internal
+<a href="http://www.telescope-optics.net/spider.htm">supports
+in reflecting telescopes</a>, and lie well within our own
+<a href="http://www.nasa.gov/mission_pages/sunearth/news/gallery/galaxy-location.html">Milky Way galaxy</a>.
+
+The faint but pervasive clouds of interstellar dust
+<a href="https://www.cosmotography.com/images/galactic_cirrus.html">ride above the galactic plane</a>
+and dimly reflect the Milky Way's starlight.
+
+Known as galactic cirrus or integrated flux nebulae they are
+associated with the Milky Way's molecular clouds.
+
+In fact, the diffuse cloud cataloged as
+<a href="http://adsabs.harvard.edu/abs/1989ApJ...346..232W">MBM 54</a>,
+less than a thousand light-years distant, fills the scene.
+
+The galaxy seemingly tangled
+in the dusty cloud is the striking spiral galaxy NGC 7497.
+
+It's some 60 million light-years away, though.
+
+Seen almost <a href="ap120526.html">edge-on</a> near the center of the field,
+NGC 7497's own spiral arms and dust lanes echo
+the colors of stars and dust
+in our own <a href="ap110520.html">Milky Way</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/NGC7497_Robert_Eder1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[WISPIT 2b: Exoplanet Carves Gap in Birth Disk]]></title>
+            <link>https://apod.nasa.gov/apod/ap250827.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250827.html</guid>
+            <dc:creator>ESO</dc:creator>
+            <dc:creator>VLT</dc:creator>
+            <dc:creator>SPHERE</dc:creator>
+            <dc:creator>ESO</dc:creator>
+            <dc:creator>Richelle van Capelleveen</dc:creator>
+            <dc:creator>Leiden Obs.</dc:creator>
+            <dc:creator>et al.</dc:creator>
+            <dc:creator>Ogetay Kayali</dc:creator>
+            <dc:creator>MTU</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 27 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+That yellow spot -- what is it?
+
+It's a young
+planet outside our Solar System]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/Wispit4b_eso_960.jpg" alt="A dark field has a series of light-colored
+elliptical rings in the center. Between two of
+the rings is a yellow-colored spot.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+That yellow spot -- what is it?
+
+It's a young
+<a href="https://science.nasa.gov/exoplanets/">planet</a> outside our Solar System.
+
+The <a href="https://iopscience.iop.org/article/10.3847/2041-8213/adf721">featured image</a> from the
+<a href="https://www.eso.org/public/teles-instr/paranal-observatory/vlt/">Very Large Telescope</a> in
+<a href="https://en.wikipedia.org/wiki/Chile">Chile</a> surprisingly captures a distant scene much like our own Solar System's birth, some 4.5 billion years ago.
+
+Although we can't look into
+<a href="ap240701.html">the past</a>
+and see Earth's formation directly, telescopes
+<a href="https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fcat-astronomer-v0-q8bmzvh7if7c1.png%3Fwidth%3D640%26crop%3Dsmart%26auto%3Dwebp%26s%3Dd804336492d4dc990f6471b0078ab4b42f025384">let us watch</a> similar processes unfolding around distant stars.
+
+At the center of this frame lies a young Sun-like star,
+hidden behind a
+<a href="https://en.wikipedia.org/wiki/Coronagraph">coronagraph</a> that blocks its bright glare.
+
+Surrounding the star is a bright, dusty
+<a href="https://en.wikipedia.org/wiki/Protoplanetary_disk">protoplanetary disk</a> -- the raw material of planets.
+
+<a href="https://science.nasa.gov/mission/hubble/science/science-highlights/finding-planetary-construction-zones/">Gaps and concentric rings</a> mark where a
+newborn world is gathering gas and dust under its gravity,
+clearing the way as it orbits the star.
+
+Although astronomers
+<a href="ap231017.html">have imaged</a> disk-embedded planets before,
+this is the
+<a href="https://iopscience.iop.org/article/10.3847/2041-8213/adf721">first-ever observation</a> of an exoplanet actively carving a gap within a disk -- the
+<a href="https://www.astronomie.nl/nieuws/en/discovery-of-the-first-ring-shaping-embedded-planet-around-a-young-solar-analog-4637">earliest direct glimpse</a> of planetary sculpting in action.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/Wispit4b_eso_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Meteor and the Star Cluster]]></title>
+            <link>https://apod.nasa.gov/apod/ap250825.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250825.html</guid>
+            <dc:creator>Yousif Alqasimi</dc:creator>
+            <dc:creator>Essa Al Jasmi</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 25 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Sometimes even the sky surprises you]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/MeteorPleiades_Alqasimi_960.jpg" alt="A starfield surrounds the bright blue stars of a
+star cluster: the Pleiades star cluster. Nearly horizontally
+across the cluster is a bright green streak, most likely
+a meteor.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Sometimes even the sky surprises you.
+
+To see more stars and faint nebulosity in the
+<a href="https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/">Pleiades</a> star cluster
+(<a href="https://en.wikipedia.org/wiki/Pleiades">M45</a>),
+long exposures are made.
+
+Many times, less interesting items appear on the exposures that were not intended -- but later edited out.
+
+These include
+<a href="https://www.mobilepixels.us/pages/what-is-a-stuck-pixel">stuck pixel</a>s,
+<a href="ap071112.html">cosmic ray</a> hits, frames with
+<a href="ap180217.html">bright clouds</a> or
+<a href="https://science.nasa.gov/moon/">Earth's Moon</a>,
+<a href="ap190212.html">airplane trails</a>,
+<a href="https://en.wikipedia.org/wiki/Lens_flare">lens flares</a>,
+<a href="ap191014.html">faint satellite trails</a>, and even
+<a href="ap041207.html">insect trail</a>s.
+
+Sometimes, though, something
+<a href="https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fplease-show-me-pictures-of-your-surprised-cats-v0-sgez0pmvydsd1.jpeg%3Fwidth%3D1080%26auto%3Dwebp%26s%3D2fad553cb814bf101ef53a25f0afe4560922171f">really interesting</a> is caught by chance.
+
+That was just the case a few weeks ago in
+<a href="https://youtu.be/1Ms1J5q2O_I">al-Ula</a>,
+<a href="https://en.wikipedia.org/wiki/Saudi_Arabia">Saudi Arabia</a>
+when a bright meteor streaked across during an
+<a href="https://www.instagram.com/p/DNTN8AwMrfT/?img_index=1">hour-long exposure</a> of the
+<a href="https://apod.nasa.gov/cgi-bin/apod/apod_search?tquery=Pleiades">Pleiades</a>.
+
+Along with the
+<a href="https://esahubble.org/images/opo0420b/">famous bright blue stars</a>, less famous and less bright blue stars,
+and
+<a href="ap240129.html">blue-reflecting dust</a> surrounding the star cluster,
+the
+<a href="https://science.nasa.gov/solar-system/meteors-meteorites/">fast rock fragment</a> created a distinctive green glow,
+likely due to vaporized metals.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/MeteorPleiades_Alqasimi_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Spinning Pulsar of the Crab Nebula]]></title>
+            <link>https://apod.nasa.gov/apod/ap250824.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250824.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>Chandra (CXC)</dc:creator>
+            <dc:creator>Hubble (STScI)</dc:creator>
+            <dc:creator>Spitzer (JPL-Caltech)</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 24 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+At the core of the
+Crab Nebula lies a city-sized, magnetized
+neutron star spinning 30 times a second]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/Crab_HubbleChandraSpitzer_1080.jpg" alt="he featured image shows the center of the Crab Nebula
+in colors mapped to Hubble, Chandra, and Spitzer space
+telescopes. The Crab pulsar appears in the center surrounded
+by a spinning disk.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+At the core of the
+<a href="https://www.nasa.gov/feature/goddard/2017/messier-1-the-crab-nebula">Crab Nebula</a> lies a city-sized, magnetized
+<a href="https://en.wikipedia.org/wiki/Neutron_star">neutron star</a> spinning 30 times a second.
+
+Known as the
+<a href="https://en.wikipedia.org/wiki/Crab_Pulsar">Crab Pulsar</a>, it is the bright spot
+in the center of the gaseous swirl at the nebula's core.
+
+About twelve <a hrer="https://spaceplace.nasa.gov/light-year/en/">light-years</a> across, the spectacular picture frames
+the glowing gas, cavities and swirling filaments near the
+<a href="ap220304.html">Crab Nebula</a>'s  center.
+
+The <a href="https://chandra.harvard.edu/photo/2018/crab/">featured picture</a> combines
+<a href="https://science.nasa.gov/ems/09_visiblelight">visible light</a>
+from the
+<a href="https://science.nasa.gov/mission/hubble/overview/about-hubble/">Hubble Space Telescope</a> in purple,
+<a href="https://science.nasa.gov/ems/11_xrays">X-ray light</a> from the
+<a href="https://chandra.harvard.edu/about/">Chandra X-ray Observatory</a> in blue,
+and <a href="https://science.nasa.gov/ems/07_infraredwaves">infrared light</a> from the
+<a href="https://www.spitzer.caltech.edu/mission/mission-overview">Spitzer Space Telescope</a> in red.
+
+Like a
+<a href="https://chandra.harvard.edu/chronicle/0201/vela.html">cosmic
+dynamo</a>, the Crab <a href="ap010602.html">pulsar powers</a> the
+emission from the nebula, driving a
+<a href="ap220522.html">shock wave</a> through surrounding
+material and accelerating the spiraling electrons.
+
+With more mass than
+<a href="https://www.google.com/search?q=mass+of+the+sun">the Sun</a>
+and the density of an <a href="http://hyperphysics.phy-astr.gsu.edu/hbase/
+nuclear/nucuni.html">atomic nucleus</a>,the
+<a href="https://www.youtube.com/shorts/EVX7krUYYjs">spinning pulsar</a>
+is the collapsed core of a massive star that
+<a href="https://youtu.be/aysiMbgml5g">exploded</a>.
+
+The outer parts of the Crab Nebula are the expanding
+remnants of the star's component gases.
+
+The supernova explosion was <a href="https://as1.ftcdn.net/v2/jpg/03/43/87/98/1000_F_343879856_Ino0o68y6MO3wCJsvVdclbT381NkKvhT.jpg">witnessed</a> on planet Earth in
+<a href="ap250808.html">the year 1054</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/Crab_HubbleChandraSpitzer_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fishing for the Moon]]></title>
+            <link>https://apod.nasa.gov/apod/ap250823.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250823.html</guid>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 23 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+How big is planet Earth's Moon?
+
+Compared to other moons of the Solar System,
+it's number 5 on the
+largest to smallest ranked list,
+following
+Jupiter's moon Ganymede,
+Saturn's moon Titan,
+and
+Jovian moons Callisto and
+Io]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/1000212902_bellelli1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://science.nasa.gov/moon/facts/">How big is planet Earth's Moon</a>?
+
+Compared to other moons of the Solar System,
+it's number 5 on the
+<a href="https://en.wikipedia.org/wiki/List_of_Solar_System_objects_by_size">largest to smallest ranked list</a>,
+following
+Jupiter's moon <a href="ap231128.html">Ganymede</a>,
+Saturn's moon <a href="ap250503.html">Titan</a>,
+and
+Jovian moons <a href="ap020120.html">Callisto</a> and
+<a href="ap231023.html">Io</a>.
+
+Continuing the list, the Moon comes before
+Jupiter's <a href="ap240329.html">Europa</a> and
+Neptune's <a href="ap140826.html">Triton</a>.
+
+It's also larger than
+<a href="https://en.wikipedia.org/wiki/Dwarf_planet">dwarf planets</a>
+Pluto and Eris.
+
+With a diameter of 3,475 kilometers the Moon is about 1/4
+the size of Earth though, and that does make it the largest
+moon when compared to the size of its parent Solar System planet.
+
+Of course in this
+serene, twilight sea and skyscape,
+August's rising Full Moon still appears small enough
+to be caught in the nets of an ancient fishing rig.
+
+The telephoto snapshot was taken along the Italian Costa dei
+<a href="https://en.wikipedia.org/wiki/Trabocchi_Coast">Trabocchi</a>,
+on the Adriatic Sea.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/1000212902_bellelli1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Tale of Two Nebulae]]></title>
+            <link>https://apod.nasa.gov/apod/ap250822.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250822.html</guid>
+            <dc:creator>Kent Biggs</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 22 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+This colorful telescopic view
+towards the musical northern constellation Lyra
+reveals the faint outer halos and brighter central
+ring-shaped region of M57,
+popularly known as the
+Ring Nebula]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/M57_LRGB_1K.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://www.kentbiggs.com/images/planetaries/M57.htm">This colorful telescopic view</a>
+towards the musical northern constellation Lyra
+reveals the faint outer halos and brighter central
+ring-shaped region of M57,
+popularly known as the
+<a href="https://webbtelescope.org/contents/media/images/01H82G0PP38P6PBXQ11BEVSMY0">Ring Nebula</a>.
+
+To modern astronomers M57 is a well-known
+<a href="https://en.wikipedia.org/wiki/Planetary_nebula">planetary nebula</a>.
+
+With a central ring about one light-year across,
+<a href="ap230418.html">M57 is</a>
+definitely not a planet though, but
+the gaseous shroud of one of the Milky Way's
+<a href="https://physics.weber.edu/palen/phsx1040/lectures/lplanneb.html">dying</a>
+sun-like stars.
+
+Roughly the same apparent size as M57, the fainter and
+more often overlooked barred spiral galaxy at the left is IC 1296.
+
+In fact, <a href="ap200430.html">over 100 years ago</a>
+IC 1296 would have been known as a
+<a href="https://www.e-education.psu.edu/astro801/content/l9_p2.html">spiral nebula</a>.
+
+By chance the pair are in the same field of view, and while they
+appear to have similar sizes they are actually very far apart.
+
+At a distance of a mere 2,000 light-years
+M57 is well within our own Milky Way galaxy.
+
+<a href="ap211106.html">Extragalactic</a>
+IC 1296 (aka PGC62532) is more like 200,000,000 light-years distant.
+
+That's about  100,000 times farther away than M57
+but since they appear roughly similar in size, former spiral nebula IC 1296
+must also be about 100,000
+<a href="https://chandra.si.edu/photo/scale.html">times larger</a> than planetary nebula M57.
+
+Look closely at the sharp 21st century astroimage to spot
+even more distant background galaxies
+<a href="https://www.kentbiggs.com/images/planetaries/M57.htm">scattered through the frame</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/M57_LRGB_1K.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Mostly Perseids]]></title>
+            <link>https://apod.nasa.gov/apod/ap250821.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250821.html</guid>
+            <dc:creator>Klaus Pillwatsch</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 21 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+In this predawn skyscape
+recorded during the early morning hours of August 13, mostly Perseid meteors
+are raining down on planet Earth]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/20250813_035050-TL4IMG_7698nebulb7331-7833ss_1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://www.instagram.com/p_i_k_a_s_s/p/DNiH8mztIPq/">In this predawn skyscape</a>
+recorded during the early morning hours of August 13, mostly Perseid meteors
+are raining down on planet Earth.
+
+<a href="ap250802.html">You can easily</a>
+identify the Perseid meteor streaks.
+
+They're the ones with trails that seem to converge on the
+<a href="https://www.nasa.gov/blogs/watch-the-skies/2025/08/08/bright-moonlight-could-interfere-with-view-of-perseids-peak/">annual meteor shower's</a>
+radiant, a spot in the heroic constellation Perseus,
+located off the top of the frame.
+
+That's the direction in Earth's sky that looks along
+the orbit of this meteor shower's parent, periodic
+<a href="https://science.nasa.gov/solar-system/comets/109p-swift-tuttle/">Comet Swift-Tuttle</a>.
+
+Of course the scene is a composite, a combination of about 500
+digital exposures to capture meteors
+registered with a single base frame exposure.
+
+But all exposures were taken during a period of around 2.5 hours
+from a wind farm near
+Mönchhof, Burgenland, Austria.
+
+Red lights on the individual wind turbine towers dot the foreground.
+
+In their
+<a href="https://earthsky.org/todays-image/venus-and-jupiter/">spectacular close conjunction</a>,
+bright planets Jupiter and Venus are poised above the
+<a href="ap250815.html">eastern horizon</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/20250813_035050-TL4IMG_7698nebulb7331-7833ss_1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Perseid Meteors from Durdle Door]]></title>
+            <link>https://apod.nasa.gov/apod/ap250820.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250820.html</guid>
+            <dc:creator>Josh Dury</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 20 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What are those curved arcs in the sky?
+
+Meteors -- specifically, meteors from this year's
+Perseid meteor shower]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/PerseidsDurdleDoor_Dury_960.jpg" alt="A deep sky is shown with the band of our Milky Way Galaxy
+running from the upper left to the lower right. The streaks
+or many curved meteors are seen. In the foreground a beach
+is seen with an unusual rock outcrop that has an opening.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What are those curved arcs in the sky?
+
+Meteors -- specifically, meteors from this year's
+<a href="https://science.nasa.gov/solar-system/meteors-meteorites/perseids/">Perseid meteor shower</a>.
+
+Over the past few weeks, after the sky darkened, many images of
+<a href="https://en.wikipedia.org/wiki/Perseids">Perseid meteors</a> were captured separately and merged into a single frame,
+taken earlier.
+
+Although the
+<a href="ap240811.html">meteors all traveled</a> on straight paths,
+these paths appear slightly curved by the wide-angle lens of the capturing camera.
+
+The meteor
+<a href="https://www.armandhammer.com/-/media/aah/feature/articles/cat-litter-articles/cat-agility-header-image.jpg">streaks</a> can all be traced back to a single point on the sky called the
+<a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a>, here just off the top of the frame in the
+<a href="https://en.wikipedia.org/wiki/Perseus_(constellation)">constellation of Perseus</a>.
+
+The same camera took a deep image of the background sky that brought up the
+<a href="ap250604.html">central band</a> of our
+<a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way galaxy</a> running nearly vertically through the
+<a href="https://www.joshduryphoto-media.com/astrophotography-v2?pgid=m9v1kp17-befb7637-ae9a-49f6-b3ba-119066945dc6">featured image</a>'s center.
+
+The limestone arch in the foreground in
+<a href="https://youtu.be/JYDRQFA51N0">Dorset</a>,
+<a href="https://en.wikipedia.org/wiki/England">England</a> is known as
+<a href="https://en.wikipedia.org/wiki/Durdle_Door">Durdle Door</a>,
+a name thought to survive from a thousand years ago.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/PerseidsDurdleDoor_Dury_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Giant Galaxies in Pavo]]></title>
+            <link>https://apod.nasa.gov/apod/ap250819.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250819.html</guid>
+            <dc:creator>Adam Block</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 19 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+Over 500,000 light years across,
+NGC 6872
+(bottom left) is a truly
+enormous barred spiral galaxy]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/NGC6872_block1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+Over 500,000 light years across,
+<a href="http://www.eso.org/public/images/eso9924b/">NGC 6872</a>
+(bottom left) is a truly
+<a href="https://ui.adsabs.harvard.edu/abs/2007A%26A...464..155H/abstract">enormous barred spiral galaxy</a>.
+
+At least 5 times the size of our own large Milky Way,
+<a href="https://ui.adsabs.harvard.edu/abs/2014ApJ...795...89E/abstract">NGC 6872 is the largest</a>
+known spiral galaxy.
+
+About 200 million light-years distant
+toward the southern constellation Pavo, the Peacock,
+the appearance of this <a href="ap110403.html">giant galaxy's</a>
+stretched out spiral arms suggest the wings of a giant bird.
+
+So its popular moniker is the Condor galaxy.
+
+Lined with massive young, bluish star clusters and
+<a href="https://ui.adsabs.harvard.edu/abs/2009ApJ...691.1921M/abstract">star-forming regions</a>,
+the extended and distorted spiral arms are
+due to NGC 6872's past gravitational interactions with the nearby smaller
+<a href="http://chandra.harvard.edu/photo/2009/ngc6872/">galaxy IC 4970</a>,
+visible here below the giant spiral galaxy's core.
+
+Other members of the southern
+<a href="https://www.astroexplorer.org/details/apj296376f1">Pavo galaxy group</a>
+are scattered through this
+<a href="https://www.adamblockphotos.com/ngc-6872.html">magnificent galaxy group portrait</a>,
+with the dominant giant elliptical galaxy, NGC 6876,
+above and right of the soaring Condor galaxy.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/NGC6872_block1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NGC 1309: A Useful Spiral Galaxy]]></title>
+            <link>https://apod.nasa.gov/apod/ap250818.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250818.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>Hubble</dc:creator>
+            <dc:creator>L. Galbany</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 18 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+This galaxy is not only pretty -- it's useful]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/Spiral1309_HubbleGalbany_960.jpg" alt="A large spiral galaxy appears with stars in the
+foreground and smaller galaxies far in the background. The
+picturesque spiral has dark dust lanes between blue arms.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+This galaxy is not only pretty -- it's useful.
+
+A gorgeous spiral some 100 million light-years distant,
+<a href="http://en.wikipedia.org/wiki/NGC_1309">NGC 1309</a> lies on the
+banks of the constellation of the River
+(<a href="http://www.hawastsoc.org/deepsky/eri/index.html">Eridanus</a>).
+
+NGC 1309 spans about 60,000
+<a href="https://spaceplace.nasa.gov/light-year/">light-year</a>s, making it about two-thirds the size of our larger
+<a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way galaxy</a>.
+
+Bluish clusters of <a href="ap140925.html">young stars</a> and
+dust lanes are seen to trace out NGC 1309's spiral arms as they
+<a href="https://pbs.twimg.com/media/GhF-nwZbkAA2UhU.jpg">wind around</a> an older yellowish star population at its core.
+
+Not just another <a href="ap080824.html">pretty face-on</a>
+spiral galaxy, observations of NGC 1309's two recent supernovas and multiple
+<a href="ap960110.html">Cepheid variable stars</a> contribute to the
+<a href="https://lco.global/spacebook/distance/cepheid-variable-stars-supernovae-and-distance-measurement/">calibration</a> of
+<a href="https://science.nasa.gov/mission/hubble/science/science-highlights/discovering-a-runaway-universe/">the expansion</a> of the Universe.
+
+Still, after you get over
+this beautiful galaxy's grand design,
+<a href="https://esahubble.org/images/potw2530a/zoomable/">check out</a> the array of more distant background
+galaxies also recorded in
+<a href="https://esahubble.org/images/potw2530a/">this sharp image</a> from the
+<a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/Spiral1309_HubbleGalbany_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Asperitas Clouds Over New Zealand]]></title>
+            <link>https://apod.nasa.gov/apod/ap250817.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250817.html</guid>
+            <dc:creator>Witta Priester</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 17 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+What kind of clouds are these?
+
+Although their cause is presently unknown, such unusual atmospheric structures,
+as menacing as they might seem, do not appear to be harbingers of
+meteorological doom]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/asperatus_priester_1024.jpg" alt="Trees and mountains line the bottom of a landscape image
+with blue sky visible above. The sky is otherwise dominated
+by a large and unusual cloud that is brown and gold and has
+many waves and structures.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+
+What kind of clouds are these?
+
+Although their cause is presently unknown, such unusual atmospheric structures,
+as menacing as they might seem, do not appear to be harbingers of
+<a href="ap170226.html">meteorological doom</a>.
+
+Formally recognized as a distinct
+<a href="https://scied.ucar.edu/webweather/clouds/cloud-types">cloud type</a> only last year,
+<a href="https://en.wikipedia.org/wiki/Asperitas_(cloud)">asperitas</a>
+clouds can be stunning in appearance,
+unusual in occurrence, and are relatively unstudied.
+
+Whereas most low cloud decks are <a href="https://physics.stackexchange.com/questions/277662/why-do-clouds-generally-look-flat-at-the-bottom">flat bottomed</a>,
+<a href="http://cloudappreciationsociety.org/asperatus-update/comment-page-2/">asperitas clouds</a> appear to have significant
+<a href="https://www.boredpanda.com/blog/wp-content/uploads/2014/03/funny-cats-dogs-stuck-furniture-31.jpg">vertical structure</a> underneath.
+
+Speculation therefore holds that
+<a href="http://www.usatoday.com/story/weather/2015/06/20/asperatus-cloud-atlas/28994525/">asperitas clouds</a> might be related to
+<a href="ap090121.html">lenticular clouds</a> that form near mountains,
+or <a href="ap230212.html">mammatus clouds</a> associated with thunderstorms,
+or perhaps a <a href="http://en.wikipedia.org/wiki/Foehn_wind">foehn</a> --
+a type of dry downward wind that flows off mountains.
+
+Clouds from
+<a href="http://en.wikipedia.org/wiki/Nor%27west_arch">such a wind</a>
+called the
+<a href="http://en.wikipedia.org/wiki/Canterbury_arch">Canterbury arch</a>
+stream toward the east coast of New Zealand's
+<a href="http://en.wikipedia.org/wiki/South_Island,_New_Zealand">South Island</a>.
+
+The <a href="http://www.flickr.com/photos/wittap/4406137868/in/set-72157623581503907">featured image</a><a>, taken above
+</a><a href="https://www.youtube.com/watch?v=gn7ck-N53k0">Hanmer Springs</a> in
+<a href="http://en.wikipedia.org/wiki/Canterbury_Region">Canterbury</a>,
+<a href="http://en.wikipedia.org/wiki/New_Zealand">New Zealand</a> in 2005,
+shows great detail partly because sunlight illuminates the undulating
+<a href="https://climatekids.nasa.gov/cloud-formation/">clouds</a> from the side.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/asperatus_priester_1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Cool GIF of a 2025 Perseid]]></title>
+            <link>https://apod.nasa.gov/apod/ap250816.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250816.html</guid>
+            <dc:creator>Renaud &amp; Olivier Coppe</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 16 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+The camera battery died about 2am local time
+on August 12,
+while shooting
+in the bright
+moonlit skies
+from a garden in Chastre, Brabant Wallon, Belgium, planet Earth]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/perseid2025-cropped.gif" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+The camera battery died about 2am local time
+on August 12,
+<a href="https://app.astrobin.com/u/ren1450?i=5p34ay#gallery">while shooting</a>
+in the bright
+<a href="https://www.nasa.gov/blogs/watch-the-skies/2025/08/08/bright-moonlight-could-interfere-with-view-of-perseids-peak/">moonlit skies</a>
+from a garden in Chastre, Brabant Wallon, Belgium, planet Earth.
+
+But not before it captured the frames used to compose this cool
+animated gif of a brilliant Perseid meteor and a lingering
+visible trail known as a
+<a href="ap180817.html">persistent train</a>.
+
+The Perseid meteor,
+a fast moving speck of dust from the tail of
+large periodic
+<a href="https://science.nasa.gov/solar-system/comets/109p-swift-tuttle/">Comet Swift-Tuttle</a>,
+was heated to incandescence by
+<a href="https://www.space.com/3113-meteors-meteor-showers-science.html">ram pressure</a>
+and vaporized as it flashed
+through the upper atmosphere at 60 kilometers per
+<i>second</i>.
+
+Compared to the brief flash of the meteor, its
+wraith-like trail really is persistent.
+
+A characteristic of bright meteors,
+a smoke-like persistent train can often be followed for many minutes
+wafting in the winds at altitudes of 60 to 90 kilometers.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/perseid2025-cropped.gif" length="0" type="image/gif"/>
+        </item>
+        <item>
+            <title><![CDATA[Moonlight, Planets, and Perseids]]></title>
+            <link>https://apod.nasa.gov/apod/ap250815.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250815.html</guid>
+            <dc:creator>Jeff Dai</dc:creator>
+            <dc:creator>TWAN</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 15 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+In the predawn sky
+on August 13, two planets were close]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/IMG_20250813_202125v1.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://science.nasa.gov/solar-system/whats-up-august-2025-skywatching-tips-from-nasa/#hds-sidebar-nav-1">In the predawn sky</a>
+on August 13, two planets were close.
+
+And despite the glare of a waning gibbous Moon,
+bright Jupiter and even brighter Venus were hard to miss.
+
+<a href="https://earthsky.org/todays-image/venus-and-jupiter/">Their brilliant close conjunction</a>
+is poised above the eastern horizon in this early morning skyscape.
+
+The scene was captured in a single exposure from a site near Gansu, China,
+with light from both planets reflected
+in the still waters of a local pond.
+
+Also seen against the moonlight were flashes from the annual
+<a href="https://www.nasa.gov/blogs/watch-the-skies/2025/08/08/bright-moonlight-could-interfere-with-view-of-perseids-peak/">Perseid Meteor Shower</a>,
+known for its bright, fast meteors.
+
+Near the much anticipated peak of activity,
+the shower meteors briefly combined with
+the two planets for a
+<a href="ap240826.html">celestial spectacle</a>
+even in moonlit skies.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/IMG_20250813_202125v1.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[M13: The Great Globular Cluster in Hercules]]></title>
+            <link>https://apod.nasa.gov/apod/ap250814.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250814.html</guid>
+            <dc:creator>R. Jay Gabany</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 14 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+In 1716,
+English astronomer
+Edmond Halley
+noted, "This is but a little Patch, but it shews itself to the
+naked Eye, when the Sky is serene and the Moon absent]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/lrg_ngc6205_1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="http://messier.seds.org/xtra/similar/halley_pt.html">In 1716</a>,
+English astronomer
+<a href="http://www.bbc.co.uk/history/historic_figures/halley_edmond.shtml">Edmond Halley</a>
+noted, "This is but a little Patch, but it shews itself to the
+naked Eye, when the Sky is serene and the Moon absent."
+
+<a href="http://messier.seds.org/m/m013.html">Of course, M13</a>
+is now less modestly recognized as the Great Globular Cluster in
+Hercules, one of the brightest
+<a href="http://en.wikipedia.org/wiki/Globular_cluster">globular
+star clusters</a> in the northern sky.
+
+Sharp telescopic views like this one
+reveal the spectacular cluster's
+<a href="https://skyandtelescope.org/observing/gobs-of-globs-guide-to-16-spring-globular-clusters/">hundreds of thousands of stars.</a>
+
+At a distance of 25,000 light-years, the
+<a href="https://hubblesite.org/contents/news-releases/2008/news-2008-40.html">cluster stars crowd</a>
+into a region 150 light-years in diameter.
+
+<a href="ap031213.html">Approaching</a> the cluster core,
+upwards of 100 stars could be contained in a cube just 3 light-years on a side.
+
+For comparison with our neighborhood of the Milky Way, the
+<a href="ap160825.html">closest star</a> to the Sun is over
+4 light-years away.
+
+Early telescopic observers of the great globular cluster also
+noted a curious convergence of three dark lanes with a spacing
+of about 120 degrees, seen here just below the cluster center.
+
+<a href="https://www.cosmotography.com/images/small_ngc6205.html">Known as the propeller in M13</a>, the shape is likely a
+<a href="ap231120.html">chance</a> optical effect of the
+distribution of stars viewed from our perspective
+against the dense cluster core.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/lrg_ngc6205_1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Trapezium: In the Heart of Orion]]></title>
+            <link>https://apod.nasa.gov/apod/ap250813.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250813.html</guid>
+            <dc:creator>Hubble Legacy Archive</dc:creator>
+            <dc:creator>Robert Gendler</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 13 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What lies in the heart of Orion?
+
+Trapezium: four bright stars, that can be found near the center of this sharp cosmic portrait]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/OrionTrapezium_HubbleGendler_960.jpg" alt="A bright nebula occupies the center of the frame.
+The nebula is complex but roughly tan in the center and
+red around the edges. In the center are four bright blue stars.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What lies in the heart of Orion?
+
+Trapezium: four bright stars, that can be found near the center of <a href="http://www.robgendlerastropics.com/
+TrapMosaic-HST-Gendler.html">this sharp cosmic portrait</a>.
+
+Gathered within a region about 1.5 light-years in radius,
+these stars dominate the core of the dense
+<a href="ap241104.html">Orion Nebula</a> Star Cluster.
+
+<a href="https://science.nasa.gov/ems/10_ultravioletwaves">Ultraviolet</a> ionizing radiation from the
+<a href="https://en.wikipedia.org/wiki/Trapezium_Cluster">Trapezium stars</a>,
+mostly from the brightest star
+<a href="http://stars.astro.illinois.edu/sow/theta1ori.html">Theta-1
+Orionis C</a>
+powers the complex star forming region's entire visible glow.
+
+About three million years old, the Orion Nebula Cluster was
+even more <a href="https://ih1.redbubble.net/image.1754337954.2361/raf,360x360,075,t,fafafa:ca443f4786.jpg">compact</a> in its younger years and a
+<a href="https://ui.adsabs.harvard.edu/abs/2012ApJ...757...37S/abstract">dynamical study</a> indicates that
+<a href="https://skyandtelescope.org/astronomy-news/a-black-hole-in-orion/">runaway stellar collisions</a>
+at an earlier age may have formed a black hole
+with more than 100 times the mass of
+<a href="https://science.nasa.gov/sun/">the Sun</a>.
+
+The presence of a
+<a href="ap141026.html">black hole</a> within the cluster
+could explain the observed high velocities of the
+<a href="ap170321.html">Trapezium stars</a>.
+
+The Orion Nebula's distance of some 1,500
+<a href="https://spaceplace.nasa.gov/light-year/">light-years</a> make it one of the
+<a href="https://en.wikipedia.org/wiki/List_of_nearest_black_holes">closest candidate black holes</a> to Earth.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/OrionTrapezium_HubbleGendler_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Perseids from Perseus]]></title>
+            <link>https://apod.nasa.gov/apod/ap250812.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250812.html</guid>
+            <dc:creator>Marcin Rosadziński</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 12 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Where are all of these meteors coming from?
+
+In terms of direction on the sky, the pointed answer is the
+constellation of Perseus]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/PerseidsRadiant_Marcin_1080.jpg" name="imagename1" alt="A starfield is shown above a grassy field with hills on
+the horizon. The band of our Milky Way Galaxy arches across
+toward the right. Many streaks appear emanating out from a
+place on the Milky Way just above the horizon.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Where are all of these meteors coming from?
+
+In terms of direction on the sky, the pointed answer is the
+<a href="http://stars.astro.illinois.edu/sow/const.html">constellation</a> of Perseus.
+
+That is why the meteor shower that peaks tonight is known as the
+<a href="ap150813.html">Perseids</a> -- the
+<a href="https://youtu.be/CwrvN0Q9_Sg">meteors</a>
+all appear to come from a
+<a href="ap070812.html">radiant toward Perseus</a>.
+
+In terms of parent body, though, the
+<a href="https://en.wikipedia.org/wiki/Meteoroid#Meteor">sand-sized debris</a>
+that makes up the
+<a href="https://science.nasa.gov/solar-system/meteors-meteorites/perseids/">Perseids</a> meteors come from <a href="ap960219.html">Comet Swift-Tuttle</a>.
+
+The comet follows a
+<a href="ap180808.html">well-defined orbit</a> around our Sun,
+and the part of the orbit that
+<a href=" http://3.bp.blogspot.com/-vzf3tW7n2VM/T5C-PyI7DII/AAAAAAAACZY/UCr8FgmMQxE/s400/bigstock-Dog-with-globe-Our-world-is-i-25891268.JPG">approaches Earth</a> is superposed in front of Perseus.
+
+Therefore, when Earth crosses this orbit, the
+<a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a> point of falling debris appears in Perseus.
+
+<a href="https://www.instagram.com/p/DD41fPcImzU/">Featured here</a>, a composite image taken over six nights and
+containing over 100 meteors from 2024 August
+<a href="http://en.wikipedia.org/wiki/Perseids">Perseids meteor shower</a> shows many
+<a href="ap081125.html">bright meteor</a>s that
+<a href="ap090302.html">streaked</a> over the
+<a href="https://youtu.be/VVaaHclx3R8">Bieszczady Mountains</a> in
+<a href="https://en.wikipedia.org/wiki/Poland">Poland</a>.
+
+This year's
+<a href="https://www.planetary.org/articles/your-guide-meteor-shower">Perseids</a>, usually one of the
+<a href="https://www.amsmeteors.org/meteor-showers/2017-meteor-shower-list/">best meteor showers</a> of the year,
+will compete with a bright moon that
+<a href="https://youtu.be/7Hch_mP7IqM">will rise</a>, for many locations, soon
+<a href="https://www.timeanddate.com/news/astronomy/perseid-meteor-shower-2025">after</a> sunset.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/PerseidsRadiant_Marcin_1080.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Zodiacal Road]]></title>
+            <link>https://apod.nasa.gov/apod/ap250810.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250810.html</guid>
+            <dc:creator>Ruslan Merzlyakov</dc:creator>
+            <dc:creator>astrorms</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 10 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What's that strange light down the road?
+
+Dust orbiting the Sun]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/ZodiacalRoad_Merzlyakov_960.jpg" alt="A night sky is shown above a road going off into
+the distance. An unusual area of brightened sky that
+does not block background stars appears diagonally
+from the lower right across the sky.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What's that strange light down the road?
+
+<a href="ap010813.html">Dust</a> orbiting the Sun.
+
+At certain times of the year, a band of sun-reflecting dust from the inner
+<a href="https://science.nasa.gov/solar-system/">Solar System</a> appears prominently just after sunset -- or just before sunrise -- and is called
+<a href="https://en.wikipedia.org/wiki/Zodiacal_light">zodiacal light</a>.
+
+Although the
+<a href="https://en.wikipedia.org/wiki/Zodiacal_light#Origin">origin</a>
+of this dust is still being researched,
+a leading hypothesis holds that zodiacal dust originates mostly from faint
+<a href="http://astronomy.swin.edu.au/cosmos/J/Jupiter-family+Comets">Jupiter-family comets</a> and slowly spirals into the
+<a href="https://science.nasa.gov/sun/">Sun</a>.
+
+Recent analysis of
+<a href="ap151118.html">dust emitted by Comet 67P</a>,
+visited by ESA's robotic
+<a href="http://www.esa.int/Our_Activities/Space_Science/Rosetta/Europe_s_comet_chaser">Rosetta spacecraft</a>, bolsters this hypothesis.
+
+<a href="https://www.facebook.com/rmsphotography95/photos/a.386953088074201/1837984689637693/?type=3&amp;theater">Pictured</a> when climbing a road up to
+<a href="https://www.youtube.com/watch?v=-5juqIAf0ik">Teide National Park</a> in the
+<a href="https://en.wikipedia.org/wiki/Canary_Islands">Canary Islands</a> of
+<a href="https://en.wikipedia.org/wiki/Spain">Spain</a>,
+a bright triangle of
+<a href="ap171010.html">zodiacal light</a>
+appeared in the distance soon after sunset.
+
+<a href="https://www.reddit.com/media?url=https%3A%2F%2Fexternal-preview.redd.it%2FKdxAcvdKsUGqLUfz71K0MbwICIgOWrpF3QRILANcVn4.jpg%3Fauto%3Dwebp%26s%3D8d87166092d0da7b625f17ac72350c1e01a47523">Captured</a> on June 21, 2019, the scene includes bright
+<a href="https://en.wikipedia.org/wiki/Regulus">Regulus</a>,
+the
+<a href="https://www.scienceabc.com/nature/universe/how-are-so-many-stars-named-and-identified.html">alpha star</a> of the constellation
+Leo, standing above center toward the left.
+
+The <a href="ap220430.html">Beehive Star Cluster</a> (M44)
+can be spotted below center, closer to the
+horizon and also
+<a href="ap230227.html">immersed in the zodiacal glow</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/ZodiacalRoad_Merzlyakov_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Interstellar Interloper 3I/ATLAS from Hubble]]></title>
+            <link>https://apod.nasa.gov/apod/ap250809.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250809.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>David Jewitt</dc:creator>
+            <dc:creator>UCLA</dc:creator>
+            <dc:creator>STScI</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sat, 09 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+Discovered on July 1
+with the NASA-funded ATLAS
+(Asteroid Terrestrial-impact Last Alert
+System) survey telescope in Rio Hurtado, Chile,
+3I/ATLAS is so designated as the third known interstellar object
+to pass through our Solar System]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/3I_Hubble1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://science.nasa.gov/blogs/planetary-defense/2025/07/02/nasa-discovers-interstellar-comet-moving-through-solar-system/">Discovered on July 1</a>
+with the NASA-funded ATLAS
+(Asteroid Terrestrial-impact Last Alert
+System) survey telescope in Rio Hurtado, Chile,
+3I/ATLAS is so designated as the third known interstellar object
+to pass through our Solar System.
+
+It follows
+<a href="ap171122.html">1I/ʻOumuamua</a> in 2017 and the comet
+<a href="ap191214.html">2I/Borisov</a> in 2019.
+
+Also known as
+<a href="https://minorplanetcenter.net/mpec/K25/K25N12.html">C/2025 N1</a>, 3I/ATLAS is a comet.
+
+A teardrop-shaped cloud of dust, ejected from its icy nucleus
+warmed by increasing sunlight, is seen in this
+<a href="https://science.nasa.gov/asset/hubble/comet-3i-atlas/">sharp image from the Hubble</a>
+Space Telescope captured on July 21.
+
+Background stars are streaked in the exposure as Hubble tracked
+the <a href="https://www.youtube.com/watch?v=pc4A8va8NRU">fastest comet</a>
+ever recorded on its journey toward the inner solar system.
+
+An <a href="https://arxiv.org/abs/2508.02934">analysis</a>
+of the Hubble image indicates the
+<a href="https://science.nasa.gov/missions/hubble/as-nasa-missions-study-interstellar-comet-hubble-makes-size-estimate/">solid nucleus, hidden</a>
+from direct view, is likely less that 5.6 kilometers in diameter.
+
+This comet's interstellar origin is
+<a href="ap250707.html">clear from its orbit</a>,
+determined to be an eccentric, highly hyperbolic orbit that does
+not loop back around the Sun and will return
+<a href="https://en.wikipedia.org/wiki/3I/ATLAS">3I/ATLAS</a>
+to interstellar space.
+
+Not a threat to
+<a href="https://science.nasa.gov/planetary-defense/">planet Earth</a>,
+the inbound interstellar interloper is now
+within the Jupiter's orbital distance of the Sun, while its
+closest approach to the Sun will bring it just inside the orbital
+distance of Mars.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/3I_Hubble1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dawn of the Crab]]></title>
+            <link>https://apod.nasa.gov/apod/ap250808.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250808.html</guid>
+            <dc:creator>Bradley E. Schaefer</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Fri, 08 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+One of the all-time historic skyscapes occured in July 1054, when the
+Crab Supernova
+blazed into the dawn sky]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/CrabRecreation_2_1054Sky1024.jpg" name="imagename1" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+One of the all-time historic skyscapes occured in July 1054, when the
+<a href="https://en.wikipedia.org/wiki/SN_1054">Crab Supernova</a>
+blazed into the dawn sky.
+
+<a href="https://www.lehigh.edu/~dwp0/Assets/images/astroorigins.pdf">Chinese court astrologers</a>
+first saw the
+<a href="https://ui.adsabs.harvard.edu/abs/2003LNP...598....7G/abstract">Guest Star</a>
+on the morning of 4 July 1054
+next to the  star
+<a href="https://www.star-facts.com/tianguan-zeta-tauri/">Tianguan</a>
+(now cataloged as
+<a href="http://stars.astro.illinois.edu/sow/zetatau.html">Zeta Tauri</a>).
+
+The
+<a href="https://spaceplace.nasa.gov/supernova/en/">supernova</a>
+peaked in late July 1054 a bit brighter than Venus,
+and was visible in the daytime for 23 days.
+
+The Guest Star was so bright that every culture around the world
+inevitably discovered the supernova independently, although only nine
+reports survive, including those from China,
+<a href="https://www.kyohaku.go.jp/eng/learn/home/dictio/shoseki/sadaie/">Japan</a>, and
+<a href="https://www.nytimes.com/1978/07/18/archives/old-text-is-linked-to-1054-supernova-scientific-journal-tells-of.html">Constantinople</a>.
+
+This iPhone picture is from
+<a href="https://www.nps.gov/articles/000/signal-hill-petroglyphs.htm">Signal Hill</a>
+near Tucson on the morning of 26 July 2025,
+faithfully re-creates the year 1054 Dawn of the Crab,
+showing the sky as seen by
+<a href="https://www.britannica.com/topic/Hohokam-culture">Hohokam</a> peoples.
+
+The planet Venus, as a stand-in for the
+<a href="https://ui.adsabs.harvard.edu/abs/2003LNP...598..195P/abstract">supernova</a>,
+is close to the position of what is now the
+<a href="ap011227.html">Crab Nebula</a> supernova remnant.
+
+Step outside on a
+summer dawn with bright Venus, and ask yourself "What would you have
+thought in ancient times when suddenly seeing the Dawn of the Crab?"]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/CrabRecreation_2_1054Sky1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Double Cluster in Perseus]]></title>
+            <link>https://apod.nasa.gov/apod/ap250807.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250807.html</guid>
+            <dc:creator>Ron Brecher</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Thu, 07 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+
+This
+stunning starfield
+spans about three full moons (1]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/DoubleClusterBrecher1024.jpg" alt="See Explanation.  Clicking on the picture will download
+the highest resolution version available." style="max-width:100%"><br><b> Explanation: </b>
+
+<a href="https://astrodoc.ca/double-cluster-2025/">This
+stunning starfield</a>
+spans about three full moons (1.5 degrees)
+across the heroic northern constellation of
+<a href="http://en.wikipedia.org/wiki/Perseus_constellation">Perseus</a>.
+
+It holds the famous
+<a href="https://www.nasa.gov/feature/goddard/caldwell-14">pair of open star clusters</a>,
+h and Chi Persei.
+
+Also cataloged as
+<a href="http://www.messier.seds.org/xtra/ngc/n0869.html">NGC 869 (right)
+and NGC 884</a>,
+both clusters are about 7,000 light-years away and
+contain stars much younger and hotter than the Sun.
+
+Separated by only a few hundred light-years, the clusters are
+both 13 million years young
+<a href="http://arxiv.org/abs/astro-ph/0205130">based on</a>
+the ages of their
+<a href="http://www.messier.seds.org/open.html">individual stars</a>,
+evidence that both clusters were likely a product of the same star-forming
+region.
+
+Always a rewarding
+<a href="https://astrobackyard.com/double-cluster-in-perseus/">sight
+in binoculars</a> or small telescopes,
+the Double Cluster is even visible to the unaided eye from
+<a href="ap060413.html">dark locations</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/DoubleClusterBrecher1024.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Meteor before Galaxy]]></title>
+            <link>https://apod.nasa.gov/apod/ap250806.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250806.html</guid>
+            <dc:creator>Fritz
+Helmut Hemmerich</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Wed, 06 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What's that green streak in front of the Andromeda galaxy?
+
+A meteor]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/MeteorM31_hemmerich_960.jpg" alt="A starfield has the Andromeda galaxy in the center.
+Streaking down from the top is a green line with several
+bright segments -- a meteor captured coincidently.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What's that green streak in front of the Andromeda galaxy?
+
+A meteor.
+
+While photographing the
+<a href="ap150830.html">Andromeda galaxy</a> in 2016,
+near the peak of the
+<a href="https://www.facebook.com/media/set/?set=a.488496753878907&amp;type=3">Perseid</a>
+<a href="https://www.facebook.com/media/set/?set=a.2859552167482317&amp;type=3">Meteor</a>
+<a href="https://www.facebook.com/media/set/?set=a.3855532511217606&amp;type=3">Shower</a>,
+a small pebble from deep space
+<a href="ap030802.html">crossed right in front</a> of our
+<a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way Galaxy</a>'s far-distant companion.
+
+The small
+<a href="https://en.wikipedia.org/wiki/Meteoroid#Meteors">meteor</a>
+took only a fraction of a second to pass through this 10-degree field.
+
+The <a href="ap081011.html">meteor flared</a>
+several times while braking violently upon entering
+<a href="https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/">Earth's atmosphere</a>.
+
+The <a href="https://www.amsmeteors.org/fireballs/faqf/#5">green color</a>
+was created, at least in part, by the meteor's gas glowing as it vaporized.
+
+Although <a href="https://www.flickr.com/photos/fhhemmerich/28945882316/in/dateposted/">the exposure</a> was timed to catch a
+<a href="ap160808.html">Perseid meteor</a>,
+the orientation of the imaged streak seems a better match to a meteor from the
+<a href="https://en.wikipedia.org/wiki/Southern_Delta_Aquariids">Southern Delta Aquariids</a>, a
+<a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-delta-aquarid-meteor-shower">meteor shower</a> that peaked a few weeks earlier.
+
+Not coincidentally, the
+<a href="ap180808.html">Perseid Meteor Shower</a> peaks
+next week, although
+<a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-perseid-meteor-shower/">this year</a>
+the meteors will have to outshine a
+<a href="ap200408.html">sky brightened</a> by a nearly full moon.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/MeteorM31_hemmerich_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NGC 6072: A Complex Planetary Nebula from Webb]]></title>
+            <link>https://apod.nasa.gov/apod/ap250805.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250805.html</guid>
+            <dc:creator>NASA</dc:creator>
+            <dc:creator>ESA</dc:creator>
+            <dc:creator>CSA</dc:creator>
+            <dc:creator>STScI</dc:creator>
+            <dc:creator>JWST</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Tue, 05 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+Why is this nebula so complex?
+
+The Webb Space Telescope has imaged a nebula
+in great detail that is thought to have emerged from a
+Sun-like star]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/Ngc6072_webb_960.jpg" alt="A starfield is shown dominated by a complex
+nebula shown with many red filaments and with a
+light glow in a region near the center.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+Why is this nebula so complex?
+
+The <a href="https://webbtelescope.org/home">Webb Space Telescope</a> has imaged a nebula
+in great detail that is thought to have emerged from a
+<a href="https://science.nasa.gov/sun/">Sun</a>-like star.
+
+<a href="https://esawebb.org/images/weic2514a/">NGC 6072</a> has been resolved into one of the
+more unusual and complex examples of
+<a href="https://en.wikipedia.org/wiki/Planetary_nebula">planetary nebula</a>.
+
+The
+<a href="https://science.nasa.gov/centers-and-facilities/goddard/nasas-webb-traces-details-of-complex-planetary-nebula/">featured image</a> is in
+<a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared light</a> with the red color highlighting cool
+<a href="ap010113.html">hydrogen</a> gas.
+
+<a href="https://ui.adsabs.harvard.edu/abs/2010ApJ...708...93K/abstract">Study of previous images</a> of NGC 6072 indicated several likely
+<a href="ap240627.html">outflows</a> and two
+<a href="ap231017.html">disk</a>s inside the jumbled gas,
+while the new Webb image resolves new features
+likely including one disk's edge protruding on the central left.
+
+A <a href="https://ychef.files.bbci.co.uk/1280x720/p0bzc0wl.jpg">leading</a>
+origin hypothesis holds that the nebula's complexity is caused or enhanced by multiple outbursts from a star in a
+<a href="https://science.nasa.gov/universe/stars/multiple-star-systems/">multi-star system</a> near the center.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/Ngc6072_webb_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Blue Arcs Toward Andromeda]]></title>
+            <link>https://apod.nasa.gov/apod/ap250804.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250804.html</guid>
+            <dc:creator>Ogle</dc:creator>
+            <dc:creator>al</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Mon, 04 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+What are these gigantic blue arcs near the Andromeda Galaxy (M31)?
+
+Discovered in 2022 by amateur astronomers, the faint arcs -- dubbed
+SDSO 1
+-- span nearly the same angular size as M31 itself]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/M31Oxy_Collab_960.jpg" alt="The Andromeda Galaxy is shown just right of center,
+while some unusual blue arcs appear to its left.
+Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+What are these gigantic blue arcs near the Andromeda Galaxy (M31)?
+
+<a href="https://iopscience.iop.org/article/10.3847/2515-5172/acaf7e">Discovered in 2022</a> by amateur astronomers, the faint arcs -- dubbed
+<a href="https://www.astrobin.com/1d8ivk/">SDSO 1</a>
+-- span nearly the same angular size as M31 itself.
+
+At first, their origin was a mystery: are they actually
+<a href="ap230117.html">near the Andromeda Galaxy</a>,
+or alternatively <a href="https://www.reddit.com/r/CatsBeingCats/comments/17psiw8/cats_basking_in_a_sun_bath/#lightbox">near to our Sun</a>?
+
+Now, over 550 hours of combined exposure
+and a collaboration between amateur and
+professional astronomers has revealed strong evidence
+for their true nature: SDSO 1 is not
+<a href="https://science.nasa.gov/asset/hubble/intergalactic-absorbtion-clouds/">intergalactic</a>, but a new class of
+<a href="ap250713.html">planetary nebula</a> within our galaxy.
+
+Dubbed a Ghost Planetary Nebula (GPN), SDSO 1
+is the first recognized member of a new subclass of faded
+<a href="https://science.nasa.gov/category/universe/nebulae/planetary-nebulae/">planetary nebulas</a>, along with seven others also
+<a href="https://arxiv.org/abs/2507.15834">recently identified</a>.
+
+Shown in blue are extremely faint
+<a href="https://www.astronomy.com/science/oxygen-the-color-of-life/">oxygen emission</a> from the shock waves, while the
+<a href="ap221024.html">surrounding red</a>
+is a hydrogen-emitting trail that indicates the GPN's age.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/M31Oxy_Collab_960.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Milky Way and Exploding Meteor]]></title>
+            <link>https://apod.nasa.gov/apod/ap250803.html</link>
+            <guid>https://apod.nasa.gov/apod/ap250803.html</guid>
+            <dc:creator>Andre van der Hoeven</dc:creator>
+            <dc:creator>Robert Nemiroff (MTU)</dc:creator>
+            <dc:creator>Jerry Bonnell (UMCP)</dc:creator>
+            <pubDate>Sun, 03 Aug 2025 11:00:00 GMT</pubDate>
+            <description><![CDATA[
+In about a week the
+Perseid Meteor Shower will reach its maximum]]></description>
+            <content:encoded><![CDATA[<img src="https://apod.nasa.gov/apod/image/2508/MeteorBoom_vanderHoeven_750.gif" alt="A starscape is shown with the central band of the Milky
+Way Galaxy running down the center. Just to the left of the
+Milky Way is a bright meteor. In the three frame time-lapse
+image, the meteor explodes and gas and dust drift away.
+ Please see the explanation for more detailed information." style="max-width:100%"><br><b> Explanation: </b>
+In about a week the
+<a href="https://science.nasa.gov/solar-system/meteors-meteorites/perseids/">Perseid Meteor Shower</a> will reach its maximum.
+
+Grains of icy rock will
+<a href="ap150813.html">streak across the sky</a>
+as they evaporate during entry into
+<a href="https://www.nasa.gov/general/what-is-earths-atmosphere/">Earth's atmosphere</a>.
+
+These grains were shed from
+<a href="https://science.nasa.gov/solar-system/comets/109p-swift-tuttle/">Comet Swift-Tuttle</a>.
+
+The <a href="ap130813.html">Perseids</a>
+result from the annual crossing of the Earth through
+<a href="ap960219.html">Comet Swift-Tuttle</a>'s orbit, and are
+typically the most active
+<a href="http://www.amsmeteors.org/meteor-showers/meteor-shower-calendar/">meteor shower</a> of the year.
+
+Although it is hard to predict the level of activity in
+<a href="https://apod.nasa.gov/cgi-bin/apod/apod_search?tquery=meteor+shower">any meteor shower</a>, in a clear dark sky an observer might see a
+<a href="https://en.wikipedia.org/wiki/Meteoroid#Meteors">meteor</a> a minute.
+
+This year's
+<a href="ap240826.html">Perseids</a>
+peak just a few days after
+<a href="ap240915.html">full moon</a>,
+and so some faint meteors will be lost to the
+<a href="ap150615.html">lunar skyglow</a>.
+
+<a href="https://www.space.com/32868-perseid-meteor-shower-guide.html">
+Meteor showers</a> in general are best seen from a <a href="https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fcomment-funny-cat-pics-cuz-thats-what-the-internet-was-made-v0-eh278ly294cb1.jpeg%3Fwidth%3D853%26format%3Dpjpg%26auto%3Dwebp%26s%3Dc2baeec6424c8311dcad5389358501e703b56f2e">relaxing position</a>, away from lights.
+
+<a href="https://www.flickr.com/photos/avdhoeven/20142339228/sizes/c/">Featured here</a>
+is a meteor caught
+<a href=" image/1508/MeteorBoom_vanderHoeven_750.mp4">exploding</a> during the 2015 Perseids above
+<a href="https://en.wikipedia.org/wiki/Austria">Austria</a>
+next to the central band of our
+<a href="https://science.nasa.gov/universe/galaxies/">Milky Way Galaxy</a>.]]></content:encoded>
+            <enclosure url="https://apod.nasa.gov/apod/image/2508/MeteorBoom_vanderHoeven_750.gif" length="0" type="image/gif"/>
+        </item>
+    </channel>
+</rss>

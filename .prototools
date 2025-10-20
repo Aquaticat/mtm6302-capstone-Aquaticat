@@ -1,0 +1,16 @@
+proto = "latest"
+moon = "latest"
+
+bun = "latest"
+
+# Package manager
+pnpm = "latest"
+node = "latest"
+
+[settings]
+auto-install = true
+auto-clean = true
+detect-strategy = "only-prototools"
+
+[env]
+file = ".env"

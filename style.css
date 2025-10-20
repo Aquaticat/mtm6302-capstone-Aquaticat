@@ -90,7 +90,7 @@ input[type=date] {
   cursor: text;
 
   font-feature-settings: "tnum" 1;
-  inline-size: 12ch;
+  inline-size: 13ch;
 }
 
 body {

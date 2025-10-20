@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "*",
+    "feedsmith": "*",
+    "typescript": "*"
+  },
+  "dependencies": {
+    "elysia": "*",
+    "vite": "npm:rolldown-vite"
+  },
+  "scripts": {
+    "serveJsonl": "bun --hot apod/serveJsonl.ts",
+    "html": "vite"
+  }
+}
