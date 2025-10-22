@@ -8,11 +8,13 @@ Project: Capstone
 
 1. Install [proto](https://moonrepo.dev/proto)
 
-2. Run `proto install`
+1. Run `proto install`
 
-3. Run `pnpm run serveJsonl`
+1. Run `pnpm install`.
 
-4. Run `pnpm run prod` and check its output for the url.
+1. Run `pnpm run serveJsonl`
+
+1. Run `pnpm run prod` and check its output for the url.
 
 ## mockup
 
