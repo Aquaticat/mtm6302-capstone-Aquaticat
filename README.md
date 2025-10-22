@@ -4,6 +4,16 @@ Name: Aquaticat
 
 Project: Capstone
 
+## How to run
+
+1. Install [proto](https://moonrepo.dev/proto)
+
+2. Run `proto install`
+
+3. Run `pnpm run serveJsonl`
+
+4. Run `pnpm run prod` and check its output for the url.
+
 ## mockup
 
 See ![png](mockup.png) and ![pdf](mockup.pdf).
@@ -48,3 +58,24 @@ Everything is tinted blue to look more like "space".
 
 11. Copypaste current card to favorites twice.
 
+## part 4 report
+
+1.  Turns out I was shooting myself in the foot with fullBleed hr. They do create paint overflow although there's no layout overflow.
+
+    Fixed by adding `contain: paint` to parent container.
+
+2.  Used official rss and transformed it to jsonc and started a Elysia server to fake the now-down api.
+
+    Comparing to official api, added "availableDates" return on 404.
+
+3.  Not having TypeScript, only JSDoc is pain.
+
+4.  Deterministic random is essential for development.
+
+5.  Pick random item from array apparently isn't built-in.
+
+6.  Event listeners are not cloned by default.
+
+    Waiting for Baseline support for Atomic move.
+
+7.  Browsers add max-width and max-height to popovers by default, making them impossible to go full bleed with center, unless you somehow figure it out and override them.
