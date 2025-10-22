@@ -1,3 +1,9 @@
+// #region Configuration & Constants
+
+/**
+ * Type definition for APOD (Astronomy Picture of the Day) API response entries.
+ * Represents the structure of data returned from NASA's APOD API.
+ */
 // type JsonlEntry = {
 //   date?: string;
 //   summary?: string;
@@ -14,41 +20,53 @@ const { apiKey, url, mode, } = {
   mode: import.meta.env?.MODE ?? 'production',
 };
 
+// Use deterministic random (0.1) in development/test mode for reproducible results
 const random = mode === 'production' ? Math.random : () => 0.1;
+
+// #endregion
+
+// #region DOM Element References
 
 const currentCard = document.querySelector('.current.card',);
 
 if (!currentCard)
-  throw new Error('must be a current card',);
+  throw new Error('Current card element not found in DOM',);
 
 const currentDateInput = currentCard.querySelector('.dateInput',);
 
 if (!currentDateInput)
-  throw new Error('current date input not found',);
+  throw new Error('Date input element not found in current card',);
 
 const currentFavoriteToggle = currentCard.querySelector('.favoriteToggle',);
 
 if (!currentFavoriteToggle)
-  throw new Error('current favorite toggle not found',);
+  throw new Error('Favorite toggle button not found in current card',);
 
 const favoritesList = document.querySelector('.favorites__list',);
 
 if (!favoritesList)
-  throw new Error('favorites list not found',);
+  throw new Error('Favorites list element not found in DOM',);
 
 favoritesList.innerHTML = getStored();
+
+// #endregion
+
+// #region Storage Functions
 
 function updateStored() {
   localStorage.setItem('favoritesList', favoritesList.innerHTML,);
 }
 
 /**
- *
  * @returns {string} valid html
  */
 function getStored() {
   return localStorage.getItem('favoritesList',) ?? '';
 }
+
+// #endregion
+
+// #region Utility Functions
 
 /**
  * Updates both the value property and value attribute of an input element.
@@ -64,10 +82,9 @@ function getStored() {
  * @param {HTMLInputElement} inputElement
  * @param {string} newValue
  */
-function updateValue(inputElement, newValue)
-{
+function updateValue(inputElement, newValue,) {
   inputElement.value = newValue;
-  inputElement.setAttribute('value', newValue);
+  inputElement.setAttribute('value', newValue,);
 }
 
 /**
@@ -81,9 +98,13 @@ function getFormattedDate(myDate,) {
     y: myDate.getFullYear(),
   };
 
+  /** @type {string} $0d - Zero-padded day (e.g., "01", "15") */
+  /** @type {string} $0m - Zero-padded month (e.g., "01", "12") */
+  /** @type {string} yyyy - Four-digit year (e.g., "2025") */
   const { $0d, $0m, yyyy, } = { $0d: String(d,).padStart(2, '0',),
     $0m: String(m,).padStart(2, '0',), yyyy: String(y,), };
 
+  /** @type {`${number}-${number}-${number}`} yyyyHyphen0mHyphen0d - ISO 8601 date format (YYYY-MM-DD) */
   const yyyyHyphen0mHyphen0d = `${yyyy}-${$0m}-${$0d}`;
 
   return yyyyHyphen0mHyphen0d;
@@ -108,6 +129,7 @@ async function getResponse(myFormattedDate,) {
  * @returns {T}
  */
 function getRandomItem(myArray,) {
+  // Bitwise OR (| 0) truncates to integer, equivalent to Math.floor for positive numbers
   return myArray[(random() * myArray.length) | 0];
 }
 
@@ -137,6 +159,10 @@ function populateCard(card, data,) {
   detailsContent.innerHTML = paragraphs.map(p => `<p>${p}</p>`).join('\n',);
 }
 
+// #endregion
+
+// #region Data Fetching & Initialization
+
 const { fetched: {
   /**
    * @type {(`${number}-${number}-${number}`)[]}
@@ -145,19 +171,23 @@ const { fetched: {
   getFormattedDate(new Date(0,),),
 );
 
-await (async function firstFetch() {
+await (async function initCurrentCard() {
   const chosenDate = getRandomItem(
     availableDates.filter(function notFavorited(myDate,) {
       return !(getStored()?.includes(myDate,));
     },),
   );
-  updateValue(currentDateInput, chosenDate);
+  updateValue(currentDateInput, chosenDate,);
 
   const { fetched, ok, } = await getResponse(chosenDate,);
   if (!ok)
-    throw new Error('response',);
+    throw new Error('Failed to fetch initial APOD data from API',);
   populateCard(currentCard, fetched,);
 })();
+
+// #endregion
+
+// #region Event Listeners
 
 document.querySelectorAll('.image.small',).forEach(
   function onEachSmallImage(eachSmallImage,) {
@@ -174,50 +204,55 @@ document.querySelectorAll('.favoriteToggle',).forEach(
       /** @type HTMLElement */
       const card = event.target.closest('.card',);
       if (!card)
-        throw new Error('favorite toggle not in card',);
+        throw new Error('Favorite toggle button is not inside a card element',);
       const dateInput = card.querySelector('.dateInput',);
       if (!dateInput)
-        throw new Error('no dateInput associated',);
+        throw new Error('Date input element not found in card',);
 
       if (card.classList.contains('current',)) {
+        //region Mark current card as processing
         card.classList.remove('current',);
+        //endregion
+
+        //region clone card to favorites
         /** @type HTMLElement */
         const cloned = card.cloneNode(true,);
         const toBeFavoritedText = cloned.querySelector('.favoriteToggle__text',);
         if (!toBeFavoritedText)
-          throw new Error('no heart',);
+          throw new Error('Favorite toggle text element not found in cloned card',);
         toBeFavoritedText.textContent = '♥';
 
         // cloned element doesn't have event listeners cloned automatically.
-        const favoriteToggleCloned = cloned.querySelector('.favoriteToggle');
-        if (!favoriteToggleCloned) {
-          throw new Error("no toggle");
-        }
-        favoriteToggleCloned.addEventListener('click', onFavoriteToggle);
+        const favoriteToggleCloned = cloned.querySelector('.favoriteToggle',);
+        if (!favoriteToggleCloned)
+          throw new Error('Favorite toggle button not found in cloned card',);
+        favoriteToggleCloned.addEventListener('click', onFavoriteToggle,);
 
         favoritesList.insertBefore(cloned, favoritesList
           .querySelector(':scope:last-child',) ?? null,);
 
         updateStored();
+        //endregion
 
+        //region pick new current
         const newChosenDate = getRandomItem(
           availableDates.filter(function notFavorited(myDate,) {
             return !(getStored()?.includes(myDate,));
           },),
         );
 
-        updateValue(dateInput, newChosenDate);
+        updateValue(dateInput, newChosenDate,);
 
         const { fetched, ok, } = await getResponse(newChosenDate,);
         if (!ok)
-          throw new Error('response',);
+          throw new Error('Failed to fetch new APOD data from API',);
         populateCard(card, fetched,);
+        //endregion
+
         card.classList.add('current',);
       }
       else {
-        // Hypothesis: cloned element doesn't have event listeners migrated?
-        console.log(card);
-        // Why doesn't this actually remove the favorited card?
+        // card is already favorited, remove.
         card.remove();
 
         updateStored();
@@ -225,3 +260,5 @@ document.querySelectorAll('.favoriteToggle',).forEach(
     },);
   },
 );
+
+// #endregion
