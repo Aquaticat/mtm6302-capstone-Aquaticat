@@ -42,6 +42,16 @@ const altStartMarker = ' alt=\"';
 
 const altEndMarker = '\nPlease see the explanation for more detailed information.\"';
 
+type JsonlEntry = {
+  date?: string;
+  summary?: string;
+  alt?: string;
+  description?: string;
+  hdurl?: string;
+  url?: string;
+  title?: string;
+};
+
 for (const item of rssFeed.items) {
   console.log(item);
   /*
@@ -69,8 +79,7 @@ for (const item of rssFeed.items) {
   }
   */
 
-  // TODO: Better type this.
-	const entry: Record<string, string> = {};
+	const entry: JsonlEntry = {};
 
 	if (item.pubDate) {
 		const dateString = new Date(item.pubDate).toISOString().split('T')[0];

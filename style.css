@@ -10,6 +10,13 @@
   font-feature-settings: 'liga' 1, 'calt' 1;
 
   color-scheme: dark;
+
+  /*region This isn't the proper fix for double scrollbars. -- I had thought transform: scale would not make parent container exceed width. Clearly I was wrong. */
+  margin: 0;
+  max-inline-size: min(100dvi, 100%);
+  contain: content;
+  scrollbar-gutter: stable;
+  /*endregion This isn't the proper fix for double scrollbars. */
 }
 
 @font-face {
