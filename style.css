@@ -150,3 +150,23 @@ h1, .favorites__title {
     margin-block-start: 1rem;
   }
 }
+
+figure {
+  > * + * {
+    margin-block-start: 1rem;
+  }
+}
+
+.card {
+  opacity: 0.5;
+  transition: opacity 0.5s;
+  .current {
+    opacity: revert;
+  }
+}
+
+.favorites__list {
+  .card {
+    opacity: revert;
+  }
+}

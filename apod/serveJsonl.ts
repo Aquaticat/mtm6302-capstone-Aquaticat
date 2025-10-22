@@ -31,8 +31,7 @@ const app = new Elysia({})
 			set.status = 404;
 			return {
 				error: 'No record found for the specified date',
-				earliestAvailableDate: dates.at(0),
-        latestAvailableDate: dates.at(-1),
+				availableDates: dates,
 			};
 		}
 
