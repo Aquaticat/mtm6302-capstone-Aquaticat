@@ -12,7 +12,7 @@ Project: Capstone
 
 1. Run `pnpm install`.
 
-1. Run `pnpm run serveJsonl`
+1. Run `pnpm run serveJsonl` in the background.
 
 1. Run `pnpm run prod` and check its output for the url.
 
