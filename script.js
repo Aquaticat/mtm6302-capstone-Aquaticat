@@ -36,12 +36,18 @@ const favoritesList = document.querySelector('.favorites__list',);
 if (!favoritesList)
   throw new Error('favorites list not found',);
 
+favoritesList.innerHTML = getStored();
+
 function updateStored() {
   localStorage.setItem('favoritesList', favoritesList.innerHTML,);
 }
 
+/**
+ *
+ * @returns {string} valid html
+ */
 function getStored() {
-  return localStorage.getItem('favoritesList',);
+  return localStorage.getItem('favoritesList',) ?? '';
 }
 
 /**
@@ -140,7 +146,11 @@ const { fetched: {
 );
 
 await (async function firstFetch() {
-  const chosenDate = getRandomItem(availableDates,);
+  const chosenDate = getRandomItem(
+    availableDates.filter(function notFavorited(myDate,) {
+      return !(getStored()?.includes(myDate,));
+    },),
+  );
   updateValue(currentDateInput, chosenDate);
 
   const { fetched, ok, } = await getResponse(chosenDate,);
@@ -178,6 +188,13 @@ document.querySelectorAll('.favoriteToggle',).forEach(
           throw new Error('no heart',);
         toBeFavoritedText.textContent = '♥';
 
+        // cloned element doesn't have event listeners cloned automatically.
+        const favoriteToggleCloned = cloned.querySelector('.favoriteToggle');
+        if (!favoriteToggleCloned) {
+          throw new Error("no toggle");
+        }
+        favoriteToggleCloned.addEventListener('click', onFavoriteToggle);
+
         favoritesList.insertBefore(cloned, favoritesList
           .querySelector(':scope:last-child',) ?? null,);
 
@@ -185,7 +202,6 @@ document.querySelectorAll('.favoriteToggle',).forEach(
 
         const newChosenDate = getRandomItem(
           availableDates.filter(function notFavorited(myDate,) {
-            console.log(getStored(),);
             return !(getStored()?.includes(myDate,));
           },),
         );
@@ -199,6 +215,9 @@ document.querySelectorAll('.favoriteToggle',).forEach(
         card.classList.add('current',);
       }
       else {
+        // Hypothesis: cloned element doesn't have event listeners migrated?
+        console.log(card);
+        // Why doesn't this actually remove the favorited card?
         card.remove();
 
         updateStored();
