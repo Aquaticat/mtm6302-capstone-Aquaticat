@@ -198,6 +198,25 @@ document.querySelectorAll('.image.small',).forEach(
     },);
   },
 );
+/**
+ * @param {Event} event
+ */
+async function onDateInputChange(event,) {
+  console.log('here',);
+  /** @type HTMLElement */
+  const card = event.target.closest('.card',);
+  updateValue(event.target, event.target.value,);
+  const { fetched, ok, } = await getResponse(event.target.value,);
+  if (!ok)
+    throw new Error('Failed to fetch new APOD data from API',);
+  populateCard(card, fetched,);
+  updateStored();
+}
+document.querySelectorAll('.dateInput',).forEach(
+  function onEachDateInput(eachDateInput,) {
+    eachDateInput.addEventListener('input', onDateInputChange,);
+  },
+);
 document.querySelectorAll('.favoriteToggle',).forEach(
   function onEachFavoriteToggle(eachFavoriteToggle,) {
     eachFavoriteToggle.addEventListener('click', async function onFavoriteToggle(event,) {
@@ -227,6 +246,10 @@ document.querySelectorAll('.favoriteToggle',).forEach(
         if (!favoriteToggleCloned)
           throw new Error('Favorite toggle button not found in cloned card',);
         favoriteToggleCloned.addEventListener('click', onFavoriteToggle,);
+        const dateInputCloned = cloned.querySelector('.dateInput',);
+        if (!dateInputCloned)
+          throw new Error('date input not found in cloned card',);
+        dateInputCloned.addEventListener('input', onDateInputChange,);
 
         favoritesList.insertBefore(cloned, favoritesList
           .querySelector(':scope:last-child',) ?? null,);

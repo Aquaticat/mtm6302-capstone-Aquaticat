@@ -178,6 +178,13 @@ figure {
 .favorites__list {
   .card {
     opacity: revert;
+
+    + .card {
+      margin-block-start: 2rem;
+      border-block-start-width: 2px;
+      border-block-start-color: var(--light);
+      border-block-start-style: solid;
+    }
   }
 }
 
@@ -194,4 +201,8 @@ figure {
   max-height: unset;
 
   background-color: unset;
+}
+
+.image.small {
+  cursor: pointer;
 }
