@@ -8,16 +8,18 @@
 //   title?: string;
 // };
 
-const { apiKey, url, } = {
+const { apiKey, url, mode, } = {
   apiKey: import.meta.env?.VITE_NASA_API_KEY ?? 'DEMO_KEY',
   url: import.meta.env?.VITE_APOD_URL ?? 'http://localhost:10001',
+  mode: import.meta.env?.MODE ?? 'production',
 };
 
-const currentCard = document.querySelector('.current.card');
+const random = mode === 'production' ? Math.random : () => 0.1;
 
-if (!currentCard) {
-  throw new Error('must be a current card');
-}
+const currentCard = document.querySelector('.current.card',);
+
+if (!currentCard)
+  throw new Error('must be a current card',);
 
 const currentDateInput = currentCard.querySelector('.dateInput',);
 
@@ -33,6 +35,34 @@ const favoritesList = document.querySelector('.favorites__list',);
 
 if (!favoritesList)
   throw new Error('favorites list not found',);
+
+function updateStored() {
+  localStorage.setItem('favoritesList', favoritesList.innerHTML,);
+}
+
+function getStored() {
+  return localStorage.getItem('favoritesList',);
+}
+
+/**
+ * Updates both the value property and value attribute of an input element.
+ *
+ * The `value` property represents the current value, while the `value` attribute
+ * represents the default/initial value. Setting the property alone doesn't update
+ * the attribute in the DOM, so innerHTML won't reflect the current value.
+ *
+ * @see {@link https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes#content_versus_idl_attributes MDN: Content versus IDL attributes}
+ * @see {@link https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/value MDN: HTMLInputElement.value property}
+ * @see {@link https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/defaultValue MDN: HTMLInputElement.defaultValue property}
+ *
+ * @param {HTMLInputElement} inputElement
+ * @param {string} newValue
+ */
+function updateValue(inputElement, newValue)
+{
+  inputElement.value = newValue;
+  inputElement.setAttribute('value', newValue);
+}
 
 /**
  * @param {Date} myDate
@@ -67,22 +97,67 @@ async function getResponse(myFormattedDate,) {
   return { fetched: await response.json(), ok: response.ok, };
 }
 
-// avoid already favorited dates.
+/**
+ * @param {<const T>[]} myArray
+ * @returns {T}
+ */
+function getRandomItem(myArray,) {
+  return myArray[(random() * myArray.length) | 0];
+}
+
+/**
+ * @param {HTMLElement} card
+ * @param {{date?: string, summary?: string, alt?: string, description?: string, hdurl?: string, url?: string, title?: string}} data
+ */
+function populateCard(card, data,) {
+  const img = card.querySelector('.small.image',);
+  const largeImg = card.querySelector('.large.image',);
+  const imageTitle = card.querySelector('.imageTitle',);
+  const summarySpan = card.querySelector('.details__summary',);
+  const detailsContent = card.querySelector('.details__content',);
+
+  img.src = data.url;
+  img.alt = data.alt || data.title;
+  img.title = data.alt || data.title;
+  largeImg.src = data.hdurl;
+  largeImg.alt = data.alt || data.title;
+  largeImg.title = data.alt || data.title;
+
+  imageTitle.textContent = data.title;
+
+  const paragraphs = data.description.split('\n\n',).filter(p => p.trim());
+  summarySpan.textContent = data.summary || paragraphs.at(0,);
+
+  detailsContent.innerHTML = paragraphs.map(p => `<p>${p}</p>`).join('\n',);
+}
 
 const { fetched: {
   /**
-   * @type `${number}-${number}-${number}`[]
+   * @type {(`${number}-${number}-${number}`)[]}
    */ availableDates,
 }, } = await getResponse(
   getFormattedDate(new Date(0,),),
 );
 
 await (async function firstFetch() {
-  const chosenDate = availableDates[(Math.random() * availableDates.length) | 0];
-  currentDateInput.value = chosenDate;
-  // TODO: Actually fetch and populate.
+  const chosenDate = getRandomItem(availableDates,);
+  updateValue(currentDateInput, chosenDate);
+
+  const { fetched, ok, } = await getResponse(chosenDate,);
+  if (!ok)
+    throw new Error('response',);
+  populateCard(currentCard, fetched,);
 })();
 
+document.querySelectorAll('.image.small',).forEach(
+  function onEachSmallImage(eachSmallImage,) {
+    eachSmallImage.addEventListener('click', function onSmallImage(event,) {
+      /** @type HTMLDialogElement */
+      const dialog = event.target.parentElement.querySelector('dialog',);
+      dialog.showModal();
+    },);
+  },
+);
 document.querySelectorAll('.favoriteToggle',).forEach(
   function onEachFavoriteToggle(eachFavoriteToggle,) {
     eachFavoriteToggle.addEventListener('click', async function onFavoriteToggle(event,) {
@@ -91,24 +166,42 @@ document.querySelectorAll('.favoriteToggle',).forEach(
       if (!card)
         throw new Error('favorite toggle not in card',);
       const dateInput = card.querySelector('.dateInput',);
-      if (!dateInput) {
-        throw new Error('no dateInput associated');
-      }
+      if (!dateInput)
+        throw new Error('no dateInput associated',);
 
       if (card.classList.contains('current',)) {
         card.classList.remove('current',);
+        /** @type HTMLElement */
         const cloned = card.cloneNode(true,);
+        const toBeFavoritedText = cloned.querySelector('.favoriteToggle__text',);
+        if (!toBeFavoritedText)
+          throw new Error('no heart',);
+        toBeFavoritedText.textContent = '♥';
 
         favoritesList.insertBefore(cloned, favoritesList
           .querySelector(':scope:last-child',) ?? null,);
 
-        // TODO: pick a new date to display
-        const newChosenDate = availableDates[(Math.random() * availableDates.length) | 0];
+        updateStored();
 
-        dateInput.value = newChosenDate;
-        // TODO: Actually fetch and populate
-        const {fetched} = await getResponse(newChosenDate);
-        card.classList.add('current')
+        const newChosenDate = getRandomItem(
+          availableDates.filter(function notFavorited(myDate,) {
+            console.log(getStored(),);
+            return !(getStored()?.includes(myDate,));
+          },),
+        );
+
+        updateValue(dateInput, newChosenDate);
+
+        const { fetched, ok, } = await getResponse(newChosenDate,);
+        if (!ok)
+          throw new Error('response',);
+        populateCard(card, fetched,);
+        card.classList.add('current',);
+      }
+      else {
+        card.remove();
+
+        updateStored();
       }
     },);
   },

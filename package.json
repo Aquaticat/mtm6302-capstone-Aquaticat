@@ -12,6 +12,7 @@
   },
   "scripts": {
     "serveJsonl": "bun --hot apod/serveJsonl.ts",
-    "html": "vite"
+    "html": "vite",
+    "prod": "vite --mode production"
   }
 }

@@ -11,12 +11,9 @@
 
   color-scheme: dark;
 
-  /*region This isn't the proper fix for double scrollbars. -- I had thought transform: scale would not make parent container exceed width. Clearly I was wrong. */
   margin: 0;
-  max-inline-size: min(100dvi, 100%);
-  contain: content;
-  scrollbar-gutter: stable;
-  /*endregion This isn't the proper fix for double scrollbars. */
+
+  font-family: MyInter;
 }
 
 @font-face {
@@ -24,16 +21,20 @@
   src: url(./assets/InterVariable.woff2);
 }
 
-:root {
-  font-family: MyInter;
-}
-
 span {
   font-family: inherit;
 }
 
+hidden {
+  display: none !important;
+}
+
 picture, img {
-  max-inline-size: 100%;
+  max-inline-size: min(100%, 100dvmin);
+  /* TODO: For myself, investigate why min(100%, 50dvmin) doesn't work. */
+  max-block-size: 100dvmin;
+  margin-inline: auto;
+  display: block;
 }
 
 button {
@@ -61,6 +62,11 @@ details {
   }
 }
 
+a {
+  color: inherit;
+  text-decoration-color: var(--light);
+}
+
 .visuallyHidden:not(:focus):not(:active) {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -72,6 +78,10 @@ details {
 }
 
 body {
+  margin: 0;
+  contain: paint;
+  scrollbar-gutter: stable;
+
   > * + * {
     margin-block-start: 2rem;
   }
@@ -100,7 +110,7 @@ input[type=date] {
   inline-size: 13ch;
 }
 
-body {
+.container {
   max-inline-size: calc(768rem / 16);
   margin-inline: auto;
   padding-inline: 1rem;
@@ -152,7 +162,7 @@ h1, .favorites__title {
 }
 
 figure {
-  > * + * {
+  > figcaption {
     margin-block-start: 1rem;
   }
 }
@@ -160,7 +170,7 @@ figure {
 .card {
   opacity: 0.5;
   transition: opacity 0.5s;
-  .current {
+  &.current {
     opacity: revert;
   }
 }
@@ -169,4 +179,19 @@ figure {
   .card {
     opacity: revert;
   }
+}
+
+::backdrop {
+  backdrop-filter: blur(1rem);
+}
+
+[popover] {
+  border: 0;
+  padding: 0;
+
+  /* See https://simonwillison.net/2025/Mar/14/styling-an-html-dialog/ */
+  max-width: unset;
+  max-height: unset;
+
+  background-color: unset;
 }
