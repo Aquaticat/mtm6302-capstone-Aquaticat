@@ -21,13 +21,6 @@
   src: url(./assets/InterVariable.woff2);
 }
 
-span {
-  font-family: inherit;
-}
-
-hidden {
-  display: none !important;
-}
 
 picture, img {
   max-inline-size: min(100%, 100dvmin);
@@ -45,6 +38,10 @@ button {
 
 figure {
   margin: 0;
+
+  > figcaption {
+    margin-block-start: 1rem;
+  }
 }
 
 span, p {
@@ -157,12 +154,6 @@ h1, .favorites__title {
 
 .favorites {
   > * + * {
-    margin-block-start: 1rem;
-  }
-}
-
-figure {
-  > figcaption {
     margin-block-start: 1rem;
   }
 }
